@@ -3,7 +3,22 @@ guid: baf4386a7e36b4c3099c3f1b30d2aead
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Jute_Braided_Carpet
+    second: {fileID: 2100000, guid: b4fc699c08b0341109f3f642d0adcf68, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carpet_color
+    second: {fileID: 2800000, guid: 8c970f0815b9740d8a0331a2f90c5e18, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Carpet_normal
+    second: {fileID: 2800000, guid: 1288f774116dd4b209faff9aa0913234, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +64,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

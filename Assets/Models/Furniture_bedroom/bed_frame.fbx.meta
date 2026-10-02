@@ -3,7 +3,22 @@ guid: 3786fd9bd2aba41e89137da162a37201
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Walnut_Bed_Frame
+    second: {fileID: 2100000, guid: 4e3f9e80c30e94d04adb7078bc9364f5, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Bed_Frame_color
+    second: {fileID: 2800000, guid: 8f789e99596d5483cbe81328aeff7cc0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Bed_Frame_normal
+    second: {fileID: 2800000, guid: 36e27e6698df945708b6e6702eb52ec7, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +64,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

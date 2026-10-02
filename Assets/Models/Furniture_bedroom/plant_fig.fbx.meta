@@ -3,7 +3,37 @@ guid: 407640e9ae2af42288c4a4269f106d38
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bark_Fig
+    second: {fileID: 2100000, guid: bb8706712412044d6b665994d9f358bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Leaf_Fig
+    second: {fileID: 2100000, guid: b25bf7efbba57483aac16967e2a5e09f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Seagrass_Basket_Plant_Fig_Basket
+    second: {fileID: 2100000, guid: 9e57173a86425407ea2127cb002da8d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Soil
+    second: {fileID: 2100000, guid: 7a4ea76ac336c4b2582423233be47872, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Plant_Fig_Basket_color
+    second: {fileID: 2800000, guid: 8a7be73b2b65349289e707dd8a35aacd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Plant_Fig_Basket_normal
+    second: {fileID: 2800000, guid: 1f792820fd0864f98a4724f61411ece1, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +79,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

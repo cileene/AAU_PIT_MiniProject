@@ -3,7 +3,22 @@ guid: d98ec4e44e2664f34a28f39370a98d9f
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Oak_Closet
+    second: {fileID: 2100000, guid: c8902f1541222454cbebec4c95dc45d0, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Closet_color
+    second: {fileID: 2800000, guid: 179393b3353184b899ba0feea919c5a8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Closet_normal
+    second: {fileID: 2800000, guid: f86cd36e122c0456f9d018b7515bb9e1, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +64,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

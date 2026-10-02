@@ -3,7 +3,27 @@ guid: 5cfc1bd77cc334d8ba1dcf1d66b33400
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Mirror_Glass
+    second: {fileID: 2100000, guid: eefdd122c065a4fd08ff0cc244d34ad7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Oak_Mirror
+    second: {fileID: 2100000, guid: 355c0d7e557f14cde8b620d518da1fe1, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Mirror_color
+    second: {fileID: 2800000, guid: 3625f4fb3e7fd4989a4f2295ef29ba57, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Mirror_normal
+    second: {fileID: 2800000, guid: 44d2ce337dc95407c8a8c7f36819de93, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +69,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

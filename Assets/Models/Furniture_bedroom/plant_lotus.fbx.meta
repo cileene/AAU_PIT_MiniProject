@@ -3,7 +3,22 @@ guid: f3df6c20c7d984e1e9d1fd68265c75e4
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceramic_Cream
+    second: {fileID: 2100000, guid: 6d5c30ebcd3a04abbab6695bb5ac9005, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Leaf_Lotus
+    second: {fileID: 2100000, guid: 8d16e5e108d3c48a18e0f30bd510b798, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Stem_Lotus
+    second: {fileID: 2100000, guid: b60507778363e45af981526491343325, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +64,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

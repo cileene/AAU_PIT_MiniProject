@@ -3,7 +3,22 @@ guid: 760d4dcef38dd4af29aea7ecd30f584e
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Floor_Oak_Room_Floor
+    second: {fileID: 2100000, guid: 34f1782880b0d47c28802611410cead2, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Room_Floor_color
+    second: {fileID: 2800000, guid: 6fbd1c3b9c25a411ea601e7d92bec574, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Room_Floor_normal
+    second: {fileID: 2800000, guid: 90dd3c935ba4d4931b615b19d768b938, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +64,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

@@ -3,7 +3,27 @@ guid: 2348120b72259491b95c932596ee20ea
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Print_Zebra_Stool_Zebra
+    second: {fileID: 2100000, guid: 226af23304e344b26af094e3f2244d44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Walnut_Stool_Zebra
+    second: {fileID: 2100000, guid: 438efeb4e95d64fcbafad39b1cc0a776, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Stool_Zebra_color
+    second: {fileID: 2800000, guid: 6b6302873859249d194839c7a864fc48, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Stool_Zebra_normal
+    second: {fileID: 2800000, guid: ce00de0f6af3f4fea941b19baaa1389e, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +69,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

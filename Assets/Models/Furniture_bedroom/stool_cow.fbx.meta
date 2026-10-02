@@ -3,7 +3,27 @@ guid: 39aade136fabb48df9054d12b11a1d09
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Print_Cow_Stool_Cow
+    second: {fileID: 2100000, guid: 57b1822d1aae14ffab1cd546c759f4ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Walnut_Stool_Cow
+    second: {fileID: 2100000, guid: e90229f221a9a4e4d8ab6a1e6d381b3d, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Stool_Cow_color
+    second: {fileID: 2800000, guid: 50e6fe7820bc34aecb19d33d32268a75, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Stool_Cow_normal
+    second: {fileID: 2800000, guid: 3aa3561ae7f35486bab0ac263579d4b6, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +69,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

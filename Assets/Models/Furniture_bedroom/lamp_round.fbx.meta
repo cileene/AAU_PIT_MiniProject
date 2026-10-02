@@ -3,7 +3,37 @@ guid: 7e5a1079798264b39b368e3ef65a7b20
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bulb_Warm
+    second: {fileID: 2100000, guid: 87173fa7d230a42c0b24f7c28ace4da0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Ceiling_White
+    second: {fileID: 2100000, guid: 5e0a958cfe26e4d3e9ae9c3ca0f11204, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Lamp_Cord
+    second: {fileID: 2100000, guid: 49ed3e66687d748298855133dd49bec0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Paper_Cord_Shade_Lamp_Round_Shade
+    second: {fileID: 2100000, guid: 66a1e6c0c6ecd4523a2c1a4720895d25, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Lamp_Round_Shade_color
+    second: {fileID: 2800000, guid: e59dec41b18f64316aef856514065123, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Lamp_Round_Shade_normal
+    second: {fileID: 2800000, guid: ddea27ca001d54aa697ae24472f1341e, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +79,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

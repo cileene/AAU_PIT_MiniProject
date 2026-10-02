@@ -3,7 +3,17 @@ guid: 13244a00bf90547c3832cf6b0c328601
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Bedding_Beige_Duvet
+    second: {fileID: 6085359819240759361, guid: 63588f42ceb85414c86810946a15d7bd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Duvet_normal
+    second: {fileID: 2800000, guid: 414cbf7fd3ed247bbb2379ae027c6642, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +59,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

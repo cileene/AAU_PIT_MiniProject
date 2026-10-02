@@ -3,7 +3,27 @@ guid: ad1e622afe5aa4f7cbf083225b97d8ad
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Glass_Frosted
+    second: {fileID: 2100000, guid: 00ef1d46ea3d942209b4253908e58c16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Walnut_Window_Frame
+    second: {fileID: 2100000, guid: f4849fc0e30184898be7c40504c34afe, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Window_Frame_color
+    second: {fileID: 2800000, guid: 95657c360ec224667bb21335b480348c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Window_Frame_normal
+    second: {fileID: 2800000, guid: 177faa64d541a47238a335e218a9a68e, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -49,7 +69,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1
