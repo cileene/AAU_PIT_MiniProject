@@ -8,12 +8,12 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: M_Ceiling_White
-    second: {fileID: 2100000, guid: df4f81091a4fb4c36aa2af3474c01ab2, type: 2}
+    second: {fileID: 2100000, guid: 4ab40714a33c84d29877d8f86d2cb463, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: M_Plaster_Warm
-    second: {fileID: 2100000, guid: a3de8af243b54409080c0e59dc53fd75, type: 2}
+    second: {fileID: 2100000, guid: a286387d784ca4aa7899e59450e9c1bc, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
