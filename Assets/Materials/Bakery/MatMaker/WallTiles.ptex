@@ -1,0 +1,429 @@
+{
+	"connections": [
+		{
+			"from": "bricks3_2",
+			"from_port": 0,
+			"to": "math_v3",
+			"to_port": 0
+		},
+		{
+			"from": "scratches2",
+			"from_port": 0,
+			"to": "invert",
+			"to_port": 0
+		},
+		{
+			"from": "invert",
+			"from_port": 0,
+			"to": "math_v3",
+			"to_port": 1
+		},
+		{
+			"from": "math_v3",
+			"from_port": 0,
+			"to": "normal_map2",
+			"to_port": 0
+		},
+		{
+			"from": "normal_map2",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 4
+		},
+		{
+			"from": "math_v3",
+			"from_port": 0,
+			"to": "math_v3_2",
+			"to_port": 0
+		},
+		{
+			"from": "graph",
+			"from_port": 0,
+			"to": "math_v3_2",
+			"to_port": 1
+		},
+		{
+			"from": "math_v3_2",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 0
+		}
+	],
+	"label": "Graph",
+	"longdesc": "",
+	"name": "_Node_2475",
+	"node_position": {
+		"x": 0.0,
+		"y": 0.0
+	},
+	"nodes": [
+		{
+			"export_paths": {},
+			"name": "Material",
+			"node_position": {
+				"x": 309.0,
+				"y": -104.0
+			},
+			"parameters": {
+				"albedo_color": {
+					"a": 1.0,
+					"b": 1.0,
+					"g": 1.0,
+					"r": 1.0,
+					"type": "Color"
+				},
+				"ao": 1.0,
+				"depth_scale": 0.5,
+				"emission_energy": 1.0,
+				"flags_transparent": true,
+				"metallic": 0.3,
+				"normal": 1.0,
+				"roughness": 0.28,
+				"size": 9,
+				"sss": 1.0
+			},
+			"seed_int": 0,
+			"type": "material"
+		},
+		{
+			"name": "bricks3_2",
+			"node_position": {
+				"x": -572.5,
+				"y": -126.5
+			},
+			"parameters": {
+				"bevel": 0.09,
+				"columns": 4.0,
+				"corner": 0.35,
+				"mortar": 0.0,
+				"pattern": 0.0,
+				"repeat": 1.0,
+				"round": 0.0,
+				"row_offset": 0.0,
+				"rows": 4.0
+			},
+			"seed_int": 0,
+			"type": "bricks3"
+		},
+		{
+			"name": "scratches2",
+			"node_position": {
+				"x": -602.5,
+				"y": 274.5
+			},
+			"parameters": {
+				"angle": 5.0,
+				"layers": 3.0,
+				"length": 0.27,
+				"randomness": 0.15,
+				"waviness": 0.0,
+				"width": 0.16
+			},
+			"seed_int": 0,
+			"type": "scratches2"
+		},
+		{
+			"name": "math_v3",
+			"node_position": {
+				"x": -327.5,
+				"y": -144.5
+			},
+			"parameters": {
+				"clamp": false,
+				"d_in1_x": 0.0,
+				"d_in1_y": 0.0,
+				"d_in1_z": 0.0,
+				"d_in2_x": 0.0,
+				"d_in2_y": 0.0,
+				"d_in2_z": 0.0,
+				"op": 2
+			},
+			"seed_int": 0,
+			"type": "math_v3"
+		},
+		{
+			"name": "invert",
+			"node_position": {
+				"x": -386.5,
+				"y": 277.5
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "invert"
+		},
+		{
+			"name": "normal_map2",
+			"node_position": {
+				"x": 9.5,
+				"y": 60.5
+			},
+			"parameters": {
+				"buffer": 1.0,
+				"param2": 0.0,
+				"size": 9,
+				"strength": 1.0
+			},
+			"seed_int": 0,
+			"type": "normal_map2"
+		},
+		{
+			"connections": [
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform",
+					"to_port": 1
+				},
+				{
+					"from": "transform_2",
+					"from_port": 0,
+					"to": "gen_outputs",
+					"to_port": 0
+				},
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform",
+					"to_port": 2
+				},
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform_2",
+					"to_port": 0
+				},
+				{
+					"from": "transform",
+					"from_port": 0,
+					"to": "transform_2",
+					"to_port": 1
+				},
+				{
+					"from": "transform",
+					"from_port": 0,
+					"to": "transform_2",
+					"to_port": 2
+				},
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform",
+					"to_port": 0
+				}
+			],
+			"label": "Warp 2",
+			"longdesc": "",
+			"name": "graph",
+			"node_position": {
+				"x": -233.5,
+				"y": 163.5
+			},
+			"nodes": [
+				{
+					"name": "transform",
+					"node_position": {
+						"x": -292.25,
+						"y": -629.0
+					},
+					"parameters": {
+						"repeat": true,
+						"rotate": 0.0,
+						"scale_x": 1.0,
+						"scale_y": 1.0,
+						"translate_x": 0.348020792007446,
+						"translate_y": 0.370740115642548
+					},
+					"seed": 32047.0,
+					"type": "transform"
+				},
+				{
+					"name": "perlin",
+					"node_position": {
+						"x": -558.25,
+						"y": -720.0
+					},
+					"parameters": {
+						"iterations": 6.0,
+						"persistence": 0.85,
+						"scale_x": 4.0,
+						"scale_y": 4.0
+					},
+					"seed": 55134.0,
+					"type": "perlin"
+				},
+				{
+					"name": "gen_inputs",
+					"node_position": {
+						"x": -802.25,
+						"y": -655.5
+					},
+					"parameters": {},
+					"ports": [],
+					"seed": 32147.0,
+					"type": "ios"
+				},
+				{
+					"name": "gen_outputs",
+					"node_position": {
+						"x": 268.75,
+						"y": -656.5
+					},
+					"parameters": {},
+					"ports": [
+						{
+							"name": "port0",
+							"type": "rgba"
+						}
+					],
+					"seed": -38652.0,
+					"type": "ios"
+				},
+				{
+					"name": "gen_parameters",
+					"node_position": {
+						"x": -315.75,
+						"y": -905.0
+					},
+					"parameters": {
+						"param0": 4.0,
+						"param1": 4.0,
+						"param2": 6.0,
+						"param3": 0.85,
+						"param4": 0.348020792007446,
+						"param5": 0.370740115642548
+					},
+					"seed": 18604.0,
+					"type": "remote",
+					"widgets": [
+						{
+							"label": "Scale X",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "scale_x"
+								}
+							],
+							"name": "param0",
+							"type": "linked_control"
+						},
+						{
+							"label": "Scale Y",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "scale_y"
+								}
+							],
+							"name": "param1",
+							"type": "linked_control"
+						},
+						{
+							"label": "Iterations",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "iterations"
+								}
+							],
+							"name": "param2",
+							"type": "linked_control"
+						},
+						{
+							"label": "Persistance",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "persistence"
+								}
+							],
+							"name": "param3",
+							"type": "linked_control"
+						},
+						{
+							"label": "Warp X",
+							"linked_widgets": [
+								{
+									"node": "transform",
+									"widget": "translate_x"
+								},
+								{
+									"node": "transform_2",
+									"widget": "translate_x"
+								}
+							],
+							"name": "param4",
+							"type": "linked_control"
+						},
+						{
+							"label": "Warp Y",
+							"linked_widgets": [
+								{
+									"node": "transform",
+									"widget": "translate_y"
+								},
+								{
+									"node": "transform_2",
+									"widget": "translate_y"
+								}
+							],
+							"name": "param5",
+							"type": "linked_control"
+						}
+					]
+				},
+				{
+					"name": "transform_2",
+					"node_position": {
+						"x": -32.46240234375,
+						"y": -714.099975585938
+					},
+					"parameters": {
+						"repeat": true,
+						"rotate": 0.0,
+						"scale_x": 1.0,
+						"scale_y": 1.0,
+						"translate_x": 0.348020792007446,
+						"translate_y": 0.370740115642548
+					},
+					"seed": 57622.0,
+					"type": "transform"
+				}
+			],
+			"parameters": {
+				"param0": 4.0,
+				"param1": 4.0,
+				"param2": 6.0,
+				"param3": 0.85,
+				"param4": 0.348020792007446,
+				"param5": 0.370740115642548
+			},
+			"seed_int": 0,
+			"shortdesc": "",
+			"type": "graph"
+		},
+		{
+			"name": "math_v3_2",
+			"node_position": {
+				"x": -38.5,
+				"y": -154.5
+			},
+			"parameters": {
+				"clamp": false,
+				"d_in1_x": 0.0,
+				"d_in1_y": 0.0,
+				"d_in1_z": 0.0,
+				"d_in2_x": 0.0,
+				"d_in2_y": 0.0,
+				"d_in2_z": 0.0,
+				"op": 0.0
+			},
+			"seed_int": 0,
+			"type": "math_v3"
+		}
+	],
+	"parameters": {},
+	"project_thumbnail": "UklGRgwGAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSJQCAAANoCNteyJJevXrV9HAMpNX7Q9UrMd4gGEea5ksZmYGi3n3AG12ZIzVFT0X4BmrrOXdqqiUUlooyNIJImICmFOsBzh//bn89tcvAK6K1C9SVmbLdb1uM1Y0ZXysX6yVaIx1aRmvObyDqe3OZd3edRt/+PQkGmqR5K945gZIFWIwJFLELu3cv/LMWWPifFry8D0QxFomGoxAjK2Dj374ZtIwjxtd9BN4dcwrksL6lzZvGzg/mxtu+gavDeo0msLNn+xZdX4WN7z2PXyHuo36S5fvP+L8NB1teo/QZoEuNIv7VzVMkvKibwgtFqqhubxnIHFC4id8mwWrv/STbYn/q38Y32Hhzt+8+U0NIOUV96BkqLz04VmJSHwa38jB+PWPPCtRymtuQMlSObhyUmx1GN/Iw/jOvk+tNzuwZGrZ+UPJFlI2kpY2rnEdVTZU9rqCHln3+nSRfITusfObmHwMl43XR7LuyLkVJh9Du0n2vzXbyWSTzGj8l3TIeRh/GV+WTDbJDOBYN0o2UY5Bv0fOfSius/lYCljbuBQlk2iP/YErf9hZ2Uwq+z2u4tN9nWSySA3/FVXUkysHg2YR9HO0JPLsI+uTySA1xq8QIerZD18KmkHQx9ASCObNzTd7tzDfKY4az/9N2vbJpUEXFNo/34lJE6IO9iw3gy4ktKo70JLJwa3eXzS9W4BvV9fhRkz37sj9y5d6NTWl0Pn5DtyQWb1b3fPJzXg1NaTQ0OJO3JDZvQ62bX5pPUFkjhidjh87io6YN0h688NHD7ZIFWIwJFLEWgmfv4wxJfNH9OwzK/t3LlkmGozAse+/BPWJWoPIyU9/2Hhdr3tZp81oODjWL/4AjSV1xyi2XCv6x8bSZBz5v6tKZgdWUDggUgMAAHAQAJ0BKjAAMAA+kTqZSSWjIiEqtV1QsBIJaQDNi6vu6c6UYTWS5kypP4t5+PsA+Cr/L80/0V/0vcK/kf9V/3nXy9AD9VUetH5anBM2I3y+1pjLF7wiuSQSdw9+3v9OpYvMRvP/hG87DI2U6dFSQkszlfDN1ld87+ZseLPe6N5D39QFQCe/U/e1+TcAAP7+R4b0j9K/m8QEQ0oEGxxAeBL/JekN7Fsx+8ePoCnY9U5zan/wvFNahrERfvfLvWQCp+05N9x7m5fEg4regH0Rw9eQO8EdDc9XlE868PEIQthJnZGw/o4PMWjsh6scGPshnsn2xaw4kMHqocK/gLllk0uwb8AEAmYTHa5E2bYt9dgz9p1haU1rJOs5d+F2djLwY/9rElFD9M7wmjEhN20z0wmo9jHJX4s+ia/zO9p1gG/6TtY+9q0CkmYE9Bx2l0fKZRlh6FfsSFpzl/XaMt0OfCuhGWgANIESWpwsxxqY2kaK4GFcATW0zmiZmPDB3AF758HwbJM5kzpzLUAOYgqXL8rie8g0UEcM9RSMi+w1QEAjmFBvs1xQ0kesps9HhNarJu1S68EeEAFJqjDi/K/FDBQRBpIsyyxhBgC2p6m+gxn6eg6x4ikxP4jBtoOWdyuK5oaJ1d7p+Qfep0Pmw1NEr/1Vf7MNK3ajB4WtJrZRjf2G7I75v/x2+ZWj5WZlpQgellW/ePsbfUfLwF/exJC9m39EWo41McvVQ5sT3JqrnYNi9XgYrJ/PL5zDhaHV3XD/rJKZ95Lj1/80XzidPnvmm+FbesPF86gf8p4WNc63/Nh4nN9toxTAnVEombK3ieGGd622emt59TsddgtqeMm+z5EWDyQXEf9GnHmd0CGXniMUntyynWYgPR7L7bWLDxBQzloHs/7e65nE6vvtZ3sAAwktpdHqZ1BG7Sj1rO84oTBEPKvSovd5BvqGsSv9MZVmjDnGhACneW/Ya0/hfwtX6Kz5pYArJldJsvQ4+AGh8JSI1ziPrfGRPuD0bTAFXGQBqbqOLinn6cKJoIIPnnS/MvGAsEYZiNkU3aA/FIjToK8ZkdWejUXV9XnAK5tLp3afme1d5sCTLFucBDIRr7z6+S8mDWE2cffUmHZcihhJGvCAAAA=",
+	"seed_int": 0,
+	"shortdesc": "",
+	"type": "graph"
+}
