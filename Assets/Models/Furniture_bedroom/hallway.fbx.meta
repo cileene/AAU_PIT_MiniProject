@@ -23,12 +23,12 @@ ModelImporter:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Hallway_color
-    second: {fileID: 2800000, guid: d91de49b071c2414186b7f2eb2397ce2, type: 3}
+    second: {fileID: 2800000, guid: 39b02d976ab1e4a9db965224360177a1, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Hallway_normal
-    second: {fileID: 2800000, guid: 0180a4c011d20474f87285fc18cac089, type: 3}
+    second: {fileID: 2800000, guid: 7243cec96557240a7a8b004028f83865, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
