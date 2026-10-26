@@ -14,10 +14,10 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
-  m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_Fog: 1
+  m_FogColor: {r: 0.6792453, g: 0.6459614, b: 0.5671057, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.01
+  m_FogDensity: 0.082
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
@@ -4280,6 +4280,22 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 934434753}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 1.3e-44
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 1e-45
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: -4.1099884e-28
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1.58e-43
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14005,7 +14021,7 @@ MonoBehaviour:
   version: 2
   globalVolume: 0
   mode: 0
-  size: {x: 87.17424, y: 14.178164, z: 20.738092}
+  size: {x: 87.17424, y: 14.178164, z: 20.738094}
   overrideRendererFilters: 0
   minRendererVolumeSize: 0.1
   objectLayerMask:
@@ -14027,7 +14043,7 @@ MonoBehaviour:
     e20: 0
     e21: 0
     e22: 1
-    e23: 2.9690256
+    e23: 2.9690247
     e30: 0
     e31: 0
     e32: 0
@@ -14043,7 +14059,7 @@ Transform:
   m_GameObject: {fileID: 324243392}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.83777237, y: 4.5391626, z: -2.9690256}
+  m_LocalPosition: {x: -0.83777237, y: 4.5391626, z: -2.9690247}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19613,7 +19629,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 5000
   m_UseColorTemperature: 1
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: 1, z: 0, w: 1}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -27586,6 +27602,22 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 166458171}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 1.1793716
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 3.59e-43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: 2.7984804e+16
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1.58e-43
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31865,6 +31897,22 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 172825925}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 1.3e-44
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 3.04e-43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: 1.25668585e+20
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1.58e-43
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -53671,6 +53719,22 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 172825925}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 2.0131528e-22
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 3.85e-43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: 3.85e-43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1e-45
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -70696,6 +70760,14 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 266442915}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 1.7e-44
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1e-45
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -72222,6 +72294,14 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 1422644165}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 1.7e-44
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1e-45
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -95522,6 +95602,14 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 1736717372}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 1.7e-44
+      objectReference: {fileID: 0}
+    - target: {fileID: 7272806048589102892, guid: f628fd40a76d245069d40abe97db6424, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1e-45
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
