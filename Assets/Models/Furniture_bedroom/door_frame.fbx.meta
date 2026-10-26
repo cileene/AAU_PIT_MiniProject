@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: M_Oak_Door_Frame
-    second: {fileID: 2100000, guid: 4f13083cdfdaa40419c24885beb9a68c, type: 2}
+    second: {fileID: 2100000, guid: b6be3cd5b74334d16a7eb207926274f0, type: 2}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule

@@ -13,22 +13,22 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: M_Floor_Oak_Hallway
-    second: {fileID: 2100000, guid: bb6971f35db8c45ac8e25dda4ec0e702, type: 2}
+    second: {fileID: 2100000, guid: 66d6c8cfdd47b4644a865b81c6fe07ba, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: M_Plaster_Warm
-    second: {fileID: 2100000, guid: f732888d7dbcb4afabeb415ae2b6859a, type: 2}
+    second: {fileID: 2100000, guid: 08b9115143d3d44acaeafc3574440ec1, type: 2}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Hallway_color
-    second: {fileID: 2800000, guid: d91de49b071c2414186b7f2eb2397ce2, type: 3}
+    second: {fileID: 2800000, guid: 39b02d976ab1e4a9db965224360177a1, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Hallway_normal
-    second: {fileID: 2800000, guid: 0180a4c011d20474f87285fc18cac089, type: 3}
+    second: {fileID: 2800000, guid: 7243cec96557240a7a8b004028f83865, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
