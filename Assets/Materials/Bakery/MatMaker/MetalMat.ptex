@@ -1,0 +1,163 @@
+{
+	"connections": [
+		{
+			"from": "invert",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 0
+		},
+		{
+			"from": "scratches2_2",
+			"from_port": 0,
+			"to": "math_v3",
+			"to_port": 0
+		},
+		{
+			"from": "scratches2",
+			"from_port": 0,
+			"to": "math_v3",
+			"to_port": 1
+		},
+		{
+			"from": "math_v3",
+			"from_port": 0,
+			"to": "invert",
+			"to_port": 0
+		},
+		{
+			"from": "invert",
+			"from_port": 0,
+			"to": "normal_map2",
+			"to_port": 0
+		},
+		{
+			"from": "normal_map2",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 4
+		}
+	],
+	"label": "Graph",
+	"longdesc": "",
+	"name": "@Node@2738",
+	"node_position": {
+		"x": 0.0,
+		"y": 0.0
+	},
+	"nodes": [
+		{
+			"export_last_target": "Unity/URP",
+			"export_paths": {
+				"Unity/URP": "/Users/nickjerlung/UNITY/PROJECTS/AAU/AAU_PIT_MiniProject/Assets/Materials/Bakery/MatMaker/MetalMat"
+			},
+			"name": "Material",
+			"node_position": {
+				"x": 214.0,
+				"y": -16.0
+			},
+			"parameters": {
+				"albedo_color": {
+					"a": 1.0,
+					"b": 1.0,
+					"g": 1.0,
+					"r": 1.0,
+					"type": "Color"
+				},
+				"ao": 1.0,
+				"depth_scale": 0.5,
+				"emission_energy": 1.0,
+				"flags_transparent": true,
+				"metallic": 1.0,
+				"normal": 1.0,
+				"roughness": 0.15,
+				"size": 9,
+				"sss": 1.0
+			},
+			"seed_int": 0,
+			"type": "material"
+		},
+		{
+			"name": "scratches2",
+			"node_position": {
+				"x": -541.0,
+				"y": 57.0
+			},
+			"parameters": {
+				"angle": 113.0,
+				"layers": 10.0,
+				"length": 0.24,
+				"randomness": 0.18,
+				"waviness": 0.0,
+				"width": 0.02
+			},
+			"seed_int": 3176103680,
+			"type": "scratches2"
+		},
+		{
+			"name": "invert",
+			"node_position": {
+				"x": -111.5,
+				"y": 68.5
+			},
+			"parameters": {},
+			"seed_int": 0,
+			"type": "invert"
+		},
+		{
+			"name": "scratches2_2",
+			"node_position": {
+				"x": -534.0,
+				"y": -148.0
+			},
+			"parameters": {
+				"angle": 71.0,
+				"layers": 10.0,
+				"length": 0.31,
+				"randomness": 0.0,
+				"waviness": 0.0,
+				"width": 0.02
+			},
+			"seed_int": 3007064064,
+			"type": "scratches2"
+		},
+		{
+			"name": "math_v3",
+			"node_position": {
+				"x": -226.5,
+				"y": -138.5
+			},
+			"parameters": {
+				"clamp": false,
+				"d_in1_x": 0.0,
+				"d_in1_y": 0.0,
+				"d_in1_z": 0.0,
+				"d_in2_x": 0.0,
+				"d_in2_y": 0.0,
+				"d_in2_z": 0.0,
+				"op": 0.0
+			},
+			"seed_int": 0,
+			"type": "math_v3"
+		},
+		{
+			"name": "normal_map2",
+			"node_position": {
+				"x": -47.5,
+				"y": 288.5
+			},
+			"parameters": {
+				"buffer": 1.0,
+				"param2": 0.0,
+				"size": 9,
+				"strength": 0.05
+			},
+			"seed_int": 0,
+			"type": "normal_map2"
+		}
+	],
+	"parameters": {},
+	"project_thumbnail": "UklGRpwFAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSJQCAAANoCNteyJJevXrV9HAMpNX7Q9UrMd4gGEea5ksZmYGi3n3AG12ZIzVFT0X4BmrrOXdqqiUUlooyNIJImICmFOsBzh//bn89tcvAK6K1C9SVmbLdb1uM1Y0ZXysX6yVaIx1aRmvObyDqe3OZd3edRt/+PQkGmqR5K945gZIFWIwJFLELu3cv/LMWWPifFry8D0QxFomGoxAjK2Dj374ZtIwjxtd9BN4dcwrksL6lzZvGzg/mxtu+gavDeo0msLNn+xZdX4WN7z2PXyHuo36S5fvP+L8NB1teo/QZoEuNIv7VzVMkvKibwgtFqqhubxnIHFC4id8mwWrv/STbYn/q38Y32Hhzt+8+U0NIOUV96BkqLz04VmJSHwa38jB+PWPPCtRymtuQMlSObhyUmx1GN/Iw/jOvk+tNzuwZGrZ+UPJFlI2kpY2rnEdVTZU9rqCHln3+nSRfITusfObmHwMl43XR7LuyLkVJh9Du0n2vzXbyWSTzGj8l3TIeRh/GV+WTDbJDOBYN0o2UY5Bv0fOfSius/lYCljbuBQlk2iP/YErf9hZ2Uwq+z2u4tN9nWSySA3/FVXUkysHg2YR9HO0JPLsI+uTySA1xq8QIerZD18KmkHQx9ASCObNzTd7tzDfKY4az/9N2vbJpUEXFNo/34lJE6IO9iw3gy4ktKo70JLJwa3eXzS9W4BvV9fhRkz37sj9y5d6NTWl0Pn5DtyQWb1b3fPJzXg1NaTQ0OJO3JDZvQ62bX5pPUFkjhidjh87io6YN0h688NHD7ZIFWIwJFLEWgmfv4wxJfNH9OwzK/t3LlkmGozAse+/BPWJWoPIyU9/2Hhdr3tZp81oODjWL/4AjSV1xyi2XCv6x8bSZBz5v6tKZgdWUDgg4gIAAHAQAJ0BKjAAMAA+gTSUR6UjIiE41twAoBAJYgCuTsJHH/m7fe18+Y3jMY+MeuLlvXBhonelvYF/Vb/kddX9kvYT/U8Wy9usltya4WU+TYOwma45ouWX7H+MSKtO9irUBktLvqpn0RcVcvPP2Z++PW+guYueqfv7geMsqH6On8eInHqEpZfyaS4e3+oAAP78qQ5FjA/rnB+Bs4px4Bfa/t87p8rBDaMa2DMka+NHDwK452mgbtuYkq4Mjp3SoTQgO7G74r+YfPN4kXmBmhW3d/TbPjQ7ewm+xOP8sq6PVfQlxh2FDPRrCMU0+cX0DtYqriDIUV6Fua4kKuXMnMYF/rAetmUUFUe9Zt9A7YwVk6L7RNKsLKZ/ETpWTwC+mlH6noHvr5+vn9/8LZu8JmTy1cqNuTB/5xBaxdWInizzfKTk6V0NwjOadCQjfS1evdW90bprAwhlaS9pRiO1WHT1VGHNv4XSNqgrkAvtXIkAjlpjl//rxS1LxB1/G2nvz99GHaje+mbT02Plc1aG9VPCh+NT0b6gJO9KZ7aD5yYX/d+v9BtMuUdCvXDRYZfrbLm0tsseUQVoUd/M4M+1WEoDObSudJnYJdydvb0axtCMpWKNVwBOIwWxq+9B9Gz/8uT/+bYOhul4TE2M6v0GrZ35hfmFfecawnvf3iIZ7Da4BX0htHAgTD+otklx9n/j12gqFlXXrjZ/6EgObsDWs6wZ+bzJ4/KfOe8oLYoj1vbuucvVCpCOTsjtQST1tAy8fbtTlOFwN/YJHvkE5xqT0nrr2DnNW82p8oN42h//6nYfAzDSBWHp5OYpGR5m6hatKTK1HVjLTPP2cJ5SgTtMFbWkdzn6dBzv0C/8TTp8Q3/LJIb7RwteeHg2sOq9ibYjhI3jappin6ZLtCPkAWNEKWDe7242BEsh9lBRXhKeyAqpQXflrZlIYa1II3yk+Kqni5PXASJldEgdzTEopWecS7chZn2AAA==",
+	"seed_int": 0,
+	"shortdesc": "",
+	"type": "graph"
+}

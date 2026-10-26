@@ -69,10 +69,9 @@ public class BedroomProbeGrid : MonoBehaviour
 
 #if UNITY_EDITOR
         // Record and mark the change so the generated probe positions can be undone and saved in the Editor.
+        // probePositions can only be set in the Editor; in player builds it is read-only.
         UnityEditor.Undo.RecordObject(group, "Generate Probes");
-#endif
         group.probePositions = points.ToArray();
-#if UNITY_EDITOR
         UnityEditor.EditorUtility.SetDirty(group);
 #endif
         Debug.Log($"BedroomProbeGrid: placed {points.Count} light probes " +

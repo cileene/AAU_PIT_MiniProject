@@ -1,0 +1,396 @@
+{
+	"connections": [
+		{
+			"from": "normal_map2_2",
+			"from_port": 0,
+			"to": "math_v3_2",
+			"to_port": 0
+		},
+		{
+			"from": "normal_map2",
+			"from_port": 0,
+			"to": "math_v3_2",
+			"to_port": 1
+		},
+		{
+			"from": "graph",
+			"from_port": 0,
+			"to": "brightness_contrast",
+			"to_port": 0
+		},
+		{
+			"from": "brightness_contrast",
+			"from_port": 0,
+			"to": "math_v3",
+			"to_port": 1
+		},
+		{
+			"from": "brightness_contrast",
+			"from_port": 0,
+			"to": "normal_map2",
+			"to_port": 0
+		},
+		{
+			"from": "bricks3",
+			"from_port": 0,
+			"to": "math_v3",
+			"to_port": 0
+		},
+		{
+			"from": "bricks3",
+			"from_port": 0,
+			"to": "normal_map2_2",
+			"to_port": 0
+		},
+		{
+			"from": "math_v3_2",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 4
+		},
+		{
+			"from": "math_v3",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 0
+		}
+	],
+	"label": "Graph",
+	"longdesc": "",
+	"name": "_Node_7768",
+	"node_position": {
+		"x": 0.0,
+		"y": 0.0
+	},
+	"nodes": [
+		{
+			"export_last_target": "Unity/URP",
+			"export_paths": {
+				"Unity/URP": "/Users/nickjerlung/UNITY/PROJECTS/AAU/AAU_PIT_MiniProject/Assets/Materials/Bakery/MatMaker/SideWalkMat"
+			},
+			"name": "Material",
+			"node_position": {
+				"x": 135.0,
+				"y": -209.0
+			},
+			"parameters": {
+				"albedo_color": {
+					"a": 1.0,
+					"b": 0.85546875,
+					"g": 0.85546875,
+					"r": 0.85546875,
+					"type": "Color"
+				},
+				"ao": 1.0,
+				"depth_scale": 0.5,
+				"emission_energy": 1.0,
+				"flags_transparent": true,
+				"metallic": 0.13,
+				"normal": 1.0,
+				"roughness": 1.0,
+				"size": 11.0,
+				"sss": 1.0
+			},
+			"seed_int": 0,
+			"type": "material"
+		},
+		{
+			"name": "bricks3",
+			"node_position": {
+				"x": -869.0,
+				"y": -304.0
+			},
+			"parameters": {
+				"bevel": 0.03,
+				"columns": 3.0,
+				"corner": 0.3,
+				"mortar": 0.0,
+				"pattern": 5.0,
+				"repeat": 1.0,
+				"round": 0.0,
+				"row_offset": 0.56,
+				"rows": 3.0
+			},
+			"seed_int": 0,
+			"type": "bricks3"
+		},
+		{
+			"name": "math_v3_2",
+			"node_position": {
+				"x": -114.58332824707,
+				"y": 194.16667175293
+			},
+			"parameters": {
+				"clamp": false,
+				"d_in1_x": 0.0,
+				"d_in1_y": 0.0,
+				"d_in1_z": 0.0,
+				"d_in2_x": 0.0,
+				"d_in2_y": 0.0,
+				"d_in2_z": 0.0,
+				"op": 2.0
+			},
+			"seed_int": 0,
+			"type": "math_v3"
+		},
+		{
+			"name": "math_v3",
+			"node_position": {
+				"x": -195.58332824707,
+				"y": -244.833312988281
+			},
+			"parameters": {
+				"clamp": false,
+				"d_in1_x": 0.0,
+				"d_in1_y": 0.0,
+				"d_in1_z": 0.0,
+				"d_in2_x": 0.0,
+				"d_in2_y": 0.0,
+				"d_in2_z": 0.0,
+				"op": 2.0
+			},
+			"seed_int": 0,
+			"type": "math_v3"
+		},
+		{
+			"name": "brightness_contrast",
+			"node_position": {
+				"x": -523.583312988281,
+				"y": 287.166687011719
+			},
+			"parameters": {
+				"brightness": 0.42,
+				"contrast": 1.28
+			},
+			"seed_int": 0,
+			"type": "brightness_contrast"
+		},
+		{
+			"name": "normal_map2",
+			"node_position": {
+				"x": -314.583343505859,
+				"y": 480.166687011719
+			},
+			"parameters": {
+				"buffer": 1.0,
+				"param2": 0.0,
+				"size": 10.0,
+				"strength": 0.58
+			},
+			"seed_int": 0,
+			"type": "normal_map2"
+		},
+		{
+			"name": "normal_map2_2",
+			"node_position": {
+				"x": -499.583312988281,
+				"y": -69.8333129882812
+			},
+			"parameters": {
+				"buffer": 1.0,
+				"param2": 0.0,
+				"size": 10.0,
+				"strength": 0.74
+			},
+			"seed_int": 0,
+			"type": "normal_map2"
+		},
+		{
+			"connections": [
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform",
+					"to_port": 1
+				},
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform",
+					"to_port": 2
+				},
+				{
+					"from": "perlin",
+					"from_port": 0,
+					"to": "transform",
+					"to_port": 0
+				},
+				{
+					"from": "transform",
+					"from_port": 0,
+					"to": "gen_outputs",
+					"to_port": 0
+				}
+			],
+			"label": "Warp 1",
+			"longdesc": "",
+			"name": "graph",
+			"node_position": {
+				"x": -725.583374023438,
+				"y": 297.166687011719
+			},
+			"nodes": [
+				{
+					"name": "transform",
+					"node_position": {
+						"x": -259.25,
+						"y": -658.0
+					},
+					"parameters": {
+						"repeat": true,
+						"rotate": 0.0,
+						"scale_x": 1.0,
+						"scale_y": 1.0,
+						"translate_x": 0.355,
+						"translate_y": 0.305
+					},
+					"seed": 32461.0,
+					"type": "transform"
+				},
+				{
+					"name": "perlin",
+					"node_position": {
+						"x": -502.25,
+						"y": -653.0
+					},
+					"parameters": {
+						"iterations": 5.0,
+						"persistence": 0.7,
+						"scale_x": 15.0,
+						"scale_y": 11.0
+					},
+					"seed": 1093.0,
+					"type": "perlin"
+				},
+				{
+					"name": "gen_inputs",
+					"node_position": {
+						"x": -670.25,
+						"y": -647.5
+					},
+					"parameters": {},
+					"ports": [],
+					"seed": 29095.0,
+					"type": "ios"
+				},
+				{
+					"name": "gen_outputs",
+					"node_position": {
+						"x": 18.75,
+						"y": -657.5
+					},
+					"parameters": {},
+					"ports": [
+						{
+							"name": "port0",
+							"type": "rgba"
+						}
+					],
+					"seed": -12991.0,
+					"type": "ios"
+				},
+				{
+					"name": "gen_parameters",
+					"node_position": {
+						"x": -315.75,
+						"y": -893.0
+					},
+					"parameters": {
+						"param0": 15.0,
+						"param1": 11.0,
+						"param2": 5.0,
+						"param3": 0.7,
+						"param4": 0.355,
+						"param5": 0.305
+					},
+					"seed": 18520.0,
+					"type": "remote",
+					"widgets": [
+						{
+							"label": "Scale X",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "scale_x"
+								}
+							],
+							"name": "param0",
+							"type": "linked_control"
+						},
+						{
+							"label": "Scale Y",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "scale_y"
+								}
+							],
+							"name": "param1",
+							"type": "linked_control"
+						},
+						{
+							"label": "Iterations",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "iterations"
+								}
+							],
+							"name": "param2",
+							"type": "linked_control"
+						},
+						{
+							"label": "Persistance",
+							"linked_widgets": [
+								{
+									"node": "perlin",
+									"widget": "persistence"
+								}
+							],
+							"name": "param3",
+							"type": "linked_control"
+						},
+						{
+							"label": "Warp X",
+							"linked_widgets": [
+								{
+									"node": "transform",
+									"widget": "translate_x"
+								}
+							],
+							"name": "param4",
+							"type": "linked_control"
+						},
+						{
+							"label": "Warp Y",
+							"linked_widgets": [
+								{
+									"node": "transform",
+									"widget": "translate_y"
+								}
+							],
+							"name": "param5",
+							"type": "linked_control"
+						}
+					]
+				}
+			],
+			"parameters": {
+				"param0": 15.0,
+				"param1": 11.0,
+				"param2": 5.0,
+				"param3": 0.7,
+				"param4": 0.355,
+				"param5": 0.305
+			},
+			"seed_int": 2303928320,
+			"shortdesc": "",
+			"type": "graph"
+		}
+	],
+	"parameters": {},
+	"project_thumbnail": "UklGRvgFAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSJQCAAANoCNteyJJevXrV9HAMpNX7Q9UrMd4gGEea5ksZmYGi3n3AG12ZIzVFT0X4BmrrOXdqqiUUlooyNIJImICmFOsBzh//bn89tcvAK6K1C9SVmbLdb1uM1Y0ZXysX6yVaIx1aRmvObyDqe3OZd3edRt/+PQkGmqR5K945gZIFWIwJFLELu3cv/LMWWPifFry8D0QxFomGoxAjK2Dj374ZtIwjxtd9BN4dcwrksL6lzZvGzg/mxtu+gavDeo0msLNn+xZdX4WN7z2PXyHuo36S5fvP+L8NB1teo/QZoEuNIv7VzVMkvKibwgtFqqhubxnIHFC4id8mwWrv/STbYn/q38Y32Hhzt+8+U0NIOUV96BkqLz04VmJSHwa38jB+PWPPCtRymtuQMlSObhyUmx1GN/Iw/jOvk+tNzuwZGrZ+UPJFlI2kpY2rnEdVTZU9rqCHln3+nSRfITusfObmHwMl43XR7LuyLkVJh9Du0n2vzXbyWSTzGj8l3TIeRh/GV+WTDbJDOBYN0o2UY5Bv0fOfSius/lYCljbuBQlk2iP/YErf9hZ2Uwq+z2u4tN9nWSySA3/FVXUkysHg2YR9HO0JPLsI+uTySA1xq8QIerZD18KmkHQx9ASCObNzTd7tzDfKY4az/9N2vbJpUEXFNo/34lJE6IO9iw3gy4ktKo70JLJwa3eXzS9W4BvV9fhRkz37sj9y5d6NTWl0Pn5DtyQWb1b3fPJzXg1NaTQ0OJO3JDZvQ62bX5pPUFkjhidjh87io6YN0h688NHD7ZIFWIwJFLEWgmfv4wxJfNH9OwzK/t3LlkmGozAse+/BPWJWoPIyU9/2Hhdr3tZp81oODjWL/4AjSV1xyi2XCv6x8bSZBz5v6tKZgdWUDggPgMAAJAPAJ0BKjAAMAA+kTaZSCWioqEqtV6osBIJaQDOP2wPAuqeaKQQ9Z+ZGqTmj/r76D/q//m+4P+rPVq/Zb2Hf1gT7v7b+s/Aav0T2SfjI80W1xaebEbU2WxGAHPga3zOzf6R4w0zfbyImeof8VD9ud0AnsvVDz20ooQt6xC65J7/j2gIMFAA/v5uG6tFgkNe0FRMjcvhJB86brX8Rnr2/iKx7yywNRSfeSXwRBeQ8oDP2miDP1OmWH0UWmD5ttQ1VxlzAOn0f+kyxAvzNAMYoSpG3aCppB1HPoh8yBsUpL5Afsl2MWfX0mRni6TnJ4f9PS5DM0ThP7W6Ub3aw5pLafa+xSPn007+616URHOpCBJW2OOhPQVikYHj5EyOhL5YGKvtwcuE/8sESxKuGKZ+jmRW7prLrz/5EZ2mvfCR6kMqfzjc+l/zAHB0RdRewFXWhmvjpOAigF44EHVUkc3YAT1XsE8v/Vcm3YpbA7D1Ee2G8HF1iZzxpNTFdEkjHiuxFW09S/NUmr9Rj8YORyFs218mf/XFJg13gHhofD3HX77QEPoX/61VAgSaI0tSKThsp8xDMAA0371RKUliKfols1zDQlxP551ywGyPurObzmnoZJl8iw29EzlssF9m/bpAzpO8F9fSVUzg4dhRs14MvZtx071uYAL64ISv+M2/4Z1/9bEF4n26RCGOBm2lV+qYfzZqas1iq2g/nn/4VO55JB74VK0ugjFNLnqh0CpnCDciw5U3Uj2VSN7QXtmTtbQ/3IFVdEWUTv4mUe/svUwAodGVcvxY22mC6/nP/7re2Y/NCzbdqe4QU2YtmaLQcL4NPldGy6SNdGIWrpp0jE3QATC+mkaLC1utKS6ADiKH9dV/mABDlPTYfYi3SLVN1M3PrKr7N2sCXGf9NO3f8l+Z8xeYVX2IdosWs79iAnKKi68VNWVt6nIzAZQt5Ja2S8EucKoRr4EOKlyo/ctE49iBHm+8lyTxyhD1KlALiFvr270eFaF/E4kefD63mWFJeCpNJ7Wk7HQTdu0iTvKBN5REvtynPsJhconSSsajNcFM/0ikG+JMvtitQLCI9QitD+nbR0xf0W9smbLTnLAAAAAA",
+	"seed_int": 0,
+	"shortdesc": "",
+	"type": "graph"
+}
