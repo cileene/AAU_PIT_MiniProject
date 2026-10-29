@@ -2836,6 +2836,65 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!1001 &932239995
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.8051729
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.000000015456749
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 11.128456
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+      propertyPath: m_Name
+      value: "Metrovogn med d\xF8r"
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 4974984522306558807, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+    - {fileID: 5050422055867433376, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2799e04c9f966f9469c51277916cafdf, type: 3}
 --- !u!1 &943312651
 GameObject:
   m_ObjectHideFlags: 0
@@ -4644,3 +4703,4 @@ SceneRoots:
   - {fileID: 2020088800}
   - {fileID: 988586175}
   - {fileID: 804426650}
+  - {fileID: 932239995}
