@@ -74,7 +74,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8430490671393777812, guid: ba3ec50636e6c6949bce18fe98241fe8, type: 3}
       propertyPath: m_VersionIndex
-      value: 19048
+      value: 19060
       objectReference: {fileID: 0}
     - target: {fileID: 8430490671393777812, guid: ba3ec50636e6c6949bce18fe98241fe8, type: 3}
       propertyPath: m_Faces.Array.size
