@@ -1,0 +1,466 @@
+fileFormatVersion: 2
+guid: 77c98a329b2034a1aa31d04195408b16
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bark_Fig.002
+    second: {fileID: 2100000, guid: b8702b1a462ad4191a67745775a018f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bedding_Blue
+    second: {fileID: 2100000, guid: 36a3fd96756ea49a3b10da72acaf3bff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover
+    second: {fileID: 2100000, guid: b52781a45f94b462a9cb09b2d3d44ccc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_2
+    second: {fileID: 2100000, guid: 3890f398ffaa84b2784d325889203abf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_3
+    second: {fileID: 2100000, guid: 79474b2555a2743adbdb9060baedadd9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_4
+    second: {fileID: 2100000, guid: 8feaebeef0e2940a09aa143a92e7c2f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_5
+    second: {fileID: 2100000, guid: 104f18a5b209446d0b43169e4dfa3877, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_6
+    second: {fileID: 2100000, guid: 57989e0be07c743c98732e93acbeb016, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_7
+    second: {fileID: 2100000, guid: ce2e924d8d6494a59a44dd6955fbad0e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Cover_9
+    second: {fileID: 2100000, guid: 2c8c356f5dd6541469c42653c19465f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Book_Pages
+    second: {fileID: 2100000, guid: 5f73764f7bd194f9093daa675103c3d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bulb_Warm
+    second: {fileID: 2100000, guid: 20ac287f492644fb1aca45ce2ab8dcda, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ceiling_White
+    second: {fileID: 2100000, guid: 20b4a13e9e9b9424db585b6192653a6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ceramic_Cream
+    second: {fileID: 2100000, guid: 6e30c17053f534f939a5b7f678c860cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Berry
+    second: {fileID: 2100000, guid: c61243e34557743b7b770f1e6faf66e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Charcoal
+    second: {fileID: 2100000, guid: 0c60b4c2483074a9a8fe0280d01d640e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Denim_Dark
+    second: {fileID: 2100000, guid: b16828b5f816a4ca08dcd535307359b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Denim_Light
+    second: {fileID: 2100000, guid: cbd916b3a5439437e9802fd7b724cf48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Jersey_Blue
+    second: {fileID: 2100000, guid: 0b032d3201686450d83ab4bc2c07b398, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Jersey_Rose
+    second: {fileID: 2100000, guid: f2d287ee550e243af8d5740c4bd0e4d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Jersey_Sand
+    second: {fileID: 2100000, guid: 4a5ab497be40b4b7ca3c5d0351e2aaa5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Jersey_White
+    second: {fileID: 2100000, guid: df84220088bad451dae7f8bd6276ed94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Lilac
+    second: {fileID: 2100000, guid: 112e5a9fff3b04229950001ffaef3776, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Pile_Beige
+    second: {fileID: 2100000, guid: 73d4ab634e1ec405180d7ebb08b30ea5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Pile_Blue
+    second: {fileID: 2100000, guid: ce8afe6a25ce1445fa55409f3ecfaefe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Pile_Grey
+    second: {fileID: 2100000, guid: 12f842e24b22e490aaa7fab70ca67d61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Pile_Pink
+    second: {fileID: 2100000, guid: 08aa7c94bb0914e3799a4fed2b4b9f90, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Shorts
+    second: {fileID: 2100000, guid: 26c903e60657a4982ae02fe01635d4c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cloth_Sport_Black
+    second: {fileID: 2100000, guid: d07983e10d13a4482837535cc6691711, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Floor_Oak
+    second: {fileID: 2100000, guid: fc74b0ecd0218415dbc3244ee7286e30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glass_Frosted.002
+    second: {fileID: 2100000, guid: 2ecd3405457e1472a95e59b18b9d2964, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Jute_Basket
+    second: {fileID: 2100000, guid: e3acdd747209744eaa9b22313dc971ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Jute_Braided
+    second: {fileID: 2100000, guid: 1d6d502e0ce134ff7aab8ed9556d28e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lamp_Cord
+    second: {fileID: 2100000, guid: 2770844de738342f49f81b4a0b52eeca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf_Fig
+    second: {fileID: 2100000, guid: 3fba186654f2f413a89ec86e69813590, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Leaf_Lotus
+    second: {fileID: 2100000, guid: a601f01d8a8ff45168bd2c29097d2e5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Linen_Curtain
+    second: {fileID: 2100000, guid: 42ce5a922d56241d182c713ea4661749, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mattress_Beige
+    second: {fileID: 2100000, guid: a60f91d4e584446eabbe3978d0dbaeee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mirror_Glass
+    second: {fileID: 2100000, guid: 723a0f040e0e64821a335207b84d1c0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Oak_X
+    second: {fileID: 2100000, guid: d0e21d655bae340dbb82f3395c6ad998, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Oak_Y
+    second: {fileID: 2100000, guid: fce3e2f2e6bbe4261a9d5571c89c4956, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Oak_Z
+    second: {fileID: 2100000, guid: 381f8f05fa8ba4a32ba3fb81d17df491, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Paper_Cord_Shade
+    second: {fileID: 2100000, guid: 9014203ee7ee8498bb043b319e9fbeab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Soil
+    second: {fileID: 2100000, guid: a0913ff2fe99c490e81219422263b37b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stem_Lotus
+    second: {fileID: 2100000, guid: 5ef1c8f5899634841adb86c48be1e997, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tie_Blue
+    second: {fileID: 2100000, guid: c353c6c2d805143bb9ccf75c3a99cf42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tie_Navy
+    second: {fileID: 2100000, guid: 4edaf082c6b6f44e898ad9b06cecb79c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tie_Orange
+    second: {fileID: 2100000, guid: a6d9dce8741c64e96a29037a9537929f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walnut_X
+    second: {fileID: 2100000, guid: d851b2be0ea85495e81f602b17f92603, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walnut_Y
+    second: {fileID: 2100000, guid: 24429cc54776344fab03764982440579, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walnut_Z
+    second: {fileID: 2100000, guid: a412d5c55a0a943f19f9045c25e45913, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Walnut_Z.002
+    second: {fileID: 2100000, guid: 57db2712a80b34f9eba1bf158c5e0125, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Cotton
+    second: {fileID: 2800000, guid: bd982b04759434babadd3d5c1aa53851, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Denim
+    second: {fileID: 2800000, guid: c7de05b4335054012b20a09503d5ae9d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_FloorOak
+    second: {fileID: 2800000, guid: bf7257eb5fe6c4caab1b56cd8425ad91, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Jute_Basket
+    second: {fileID: 2800000, guid: 202ca3b0f0b6c4daa923b72a902ba19b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Jute_Braided
+    second: {fileID: 2800000, guid: 484bf472fec974eaf91f8cbce32e1193, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Linen
+    second: {fileID: 2800000, guid: 68b3fda196c7e40fea5f0e346c49e51f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Oak
+    second: {fileID: 2800000, guid: 6e1103c730c1d47418c9fa45780a7292, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_PaperCord
+    second: {fileID: 2800000, guid: fbaec5c5409f946839e46b4ad9c23359, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Rib
+    second: {fileID: 2800000, guid: 045d0a59d929341b29d78047914f3366, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Walnut
+    second: {fileID: 2800000, guid: 5e192309eabbb4bd788dd4e880c0cc1b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: N_Wool
+    second: {fileID: 2800000, guid: ac06a4895924d40029bddc44ca87d263, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_FloorOak
+    second: {fileID: 2800000, guid: 9db1d5c9d18b841839e62f4d5fdaa456, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_Jute_Basket
+    second: {fileID: 2800000, guid: b097576fc8cb54a53b5db351dfc0cffb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_Jute_Braided
+    second: {fileID: 2800000, guid: 8725889964b2e43c5b39296055165e7b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_Linen
+    second: {fileID: 2800000, guid: 13fa45481a9bb48dbbfeae15911591c3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_Oak
+    second: {fileID: 2800000, guid: 56a060b683ef243fd95641a2b2e40b71, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_PaperCord
+    second: {fileID: 2800000, guid: c9809c2741c624ac39ca67bcbd12c386, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: T_Walnut
+    second: {fileID: 2800000, guid: 08c6ea1f5f9994319b82e248e1c5d22f, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
