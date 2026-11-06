@@ -20,7 +20,7 @@ namespace interaction
 
         [Header("Scrolling")]
         public InputActionProperty scrollAction = new InputActionProperty(
-            new InputAction("Phone Scroll", InputActionType.Value, "<XRController>{LeftHand}/{Primary2DAxis}", expectedControlType: "Vector2"));
+            new InputAction("Phone Scroll", InputActionType.Value, "<XRController>{RightHand}/{Primary2DAxis}", expectedControlType: "Vector2"));
         public float scrollSpeed = 600f;
         public float deadzone = 0.15f;
         public bool invertScroll = false;

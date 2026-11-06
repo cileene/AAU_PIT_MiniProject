@@ -48,8 +48,8 @@ namespace sequencing
             Fader = gameObject.AddComponent<ScreenFader>();
             teleporter = gameObject.AddComponent<PlayerTeleporter>();
 
-            debugNext = new InputAction("Debug Next", InputActionType.Button, "<XRController>{RightHand}/{Primary2DAxisClick}");
-            debugRestart = new InputAction("Debug Restart", InputActionType.Button, "<XRController>{LeftHand}/{Primary2DAxisClick}",
+            debugNext = new InputAction("Debug Next", InputActionType.Button, "<XRController>{LeftHand}/{Primary2DAxisClick}");
+            debugRestart = new InputAction("Debug Restart", InputActionType.Button, "<XRController>{RightHand}/{Primary2DAxisClick}",
                 interactions: $"hold(duration={restartHoldDuration.ToString(System.Globalization.CultureInfo.InvariantCulture)})");
             debugNext.performed += _ => { if (DebugEnabled) GoToNext(); };
             debugRestart.performed += _ => { if (DebugEnabled) Restart(); };
