@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a725dc5d27ba94581b78e3b8627e505f
+guid: abc7460f8e6c64367a5416dd318720bc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3140887939690939534
-    second: IMG_1064_0
+      213: 3143092579922829986
+    second: C5C18B0F-63B4-498A-9AED-3173322BB451_1_105_c_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -141,13 +141,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_1064_0
+      name: C5C18B0F-63B4-498A-9AED-3173322BB451_1_105_c_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2065
-        height: 2752
+        width: 886
+        height: 886
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,8 +156,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 27bb96b5f035964d0800000000000000
-      internalID: -3140887939690939534
+      spriteID: 2a267727c028e9b20800000000000000
+      internalID: 3143092579922829986
       vertices: []
       indices: 
       edges: []

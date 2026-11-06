@@ -28,7 +28,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Out_DoorA
-    second: {fileID: 2100000, guid: 04d2776c31d124f22b1a3ff496760754, type: 2}
+    second: {fileID: 2100000, guid: 1932e063641b541578cbf8a093f8c466, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -38,7 +38,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Out_DoorC
-    second: {fileID: 2100000, guid: 50f2776036bfc42a7badf12ed301b66d, type: 2}
+    second: {fileID: 2100000, guid: 2102b384607f444e0a2e3baa93dd7250, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
