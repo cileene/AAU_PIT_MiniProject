@@ -8,8 +8,8 @@ public class TubeMover : MonoBehaviour
     {
         _movementVector = new Vector3(MetroTubeSpawner.TubeSpeed, 0, 0);
     }
-    void Update()
+    void LateUpdate()
     {
-        transform.position += _movementVector;
+        transform.position += _movementVector * Time.deltaTime;
     }
 }
