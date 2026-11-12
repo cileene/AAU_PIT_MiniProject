@@ -5627,7 +5627,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MetroTubeSpawner
   tubePrefab: {fileID: 1174728273220210202, guid: 57665c36b443343c88da0e9cb8f648bf, type: 3}
-  maxTubeCount: 6
+  maxTubeCount: 8
 --- !u!1001 &2018516844
 PrefabInstance:
   m_ObjectHideFlags: 0

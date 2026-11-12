@@ -5,14 +5,13 @@ using System.Linq;
 public class MetroTubeSpawner : MonoBehaviour
 {
     [SerializeField] private GameObject tubePrefab;
-    private List<GameObject> _spawnedTubes = new();
-    private GameObject _metroTubeParent;
     private static float _tubeLength;
     private Vector3 _tubeSpacing;
-    
     [SerializeField] private int maxTubeCount = 6;
+    private List<GameObject> _spawnedTubes = new();
+    
     private Transform _spawnTransform;
-    public static readonly float TubeSpeed = 10f;
+    public static readonly float TubeSpeed = 20f;
     private float _entireTunnelLength;
     private Vector3 _tunnelWrapPoint;
 
@@ -49,7 +48,7 @@ public class MetroTubeSpawner : MonoBehaviour
         SpawnInitialMetros();
     }
 
-    void Update()
+    private void Update()
     {
         if (_spawnedTubes[0].transform.position.x > _tunnelWrapPoint.x && _spawnedTubes.Count > 1)
         {
@@ -57,8 +56,8 @@ public class MetroTubeSpawner : MonoBehaviour
             var lastMetro = _spawnedTubes.Last();
             firstMetro.transform.position = lastMetro.transform.position - _tubeSpacing;
             _spawnedTubes.RemoveAt(0);
-            print("moved metro to" + firstMetro.transform.position);
             _spawnedTubes.Add(firstMetro);
+            //print("moved metro to" + firstMetro.transform.position)
         }
     }
 }
