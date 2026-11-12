@@ -11,7 +11,7 @@ public class MetroTubeSpawner : MonoBehaviour
     private List<GameObject> _spawnedTubes = new();
     
     private Transform _spawnTransform;
-    public static readonly float TubeSpeed = 20f;
+    public float tubeSpeed = 30f;
     private float _entireTunnelLength;
     private Vector3 _tunnelWrapPoint;
 
