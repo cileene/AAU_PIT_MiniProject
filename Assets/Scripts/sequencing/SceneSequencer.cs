@@ -27,6 +27,7 @@ namespace sequencing
         public bool IsTransitioning { get; private set; }
 
         PlayerTeleporter teleporter;
+        Scene startedScene;
         InputAction debugNext, debugRestart;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -80,6 +81,13 @@ namespace sequencing
             if (Instance == this) Instance = null;
             debugNext?.Dispose();
             debugRestart?.Dispose();
+        }
+
+        void Start()
+        {
+            if (startedScene == SceneManager.GetActiveScene()) return;
+            Fader.SetAlpha(1f);
+            StartCoroutine(StartScene());
         }
 
         void OnSceneLoaded(Scene scene, LoadSceneMode mode)
@@ -144,6 +152,7 @@ namespace sequencing
 
         IEnumerator StartScene()
         {
+            startedScene = SceneManager.GetActiveScene();
             for (int i = 0; i < Mathf.Max(1, spawnSettleFrames); i++) yield return null;
 
             var sceneName = SceneManager.GetActiveScene().name;
