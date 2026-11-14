@@ -2,7 +2,10 @@ using System;
 using System.Globalization;
 using System.IO;
 using UnityEngine;
+using UnityEngine.InputSystem.Controls;
+using UnityEngine.InputSystem.XR;
 using UnityEngine.XR;
+using CommonUsages = UnityEngine.XR.CommonUsages;
 
 namespace motioncapture
 {
@@ -56,6 +59,7 @@ namespace motioncapture
                 device.TryGetFeatureValue(CommonUsages.isTracked, out bool tracked);
                 device.TryGetFeatureValue(CommonUsages.devicePosition, out Vector3 p);
                 if (!device.TryGetFeatureValue(CommonUsages.deviceRotation, out Quaternion q)) q = Quaternion.identity;
+                if (i > 0) ReadAimPose(i == 1 ? XRController.leftHand : XRController.rightHand, ref p, ref q);
                 frames.Write(string.Format(Inv, ",{0},{1:F5},{2:F5},{3:F5},{4:F6},{5:F6},{6:F6},{7:F6}",
                     tracked ? 1 : 0, p.x, p.y, p.z, q.x, q.y, q.z, q.w));
                 if (i == 0) continue;
@@ -70,6 +74,15 @@ namespace motioncapture
                     trigger, grip, primary ? 1 : 0, secondary ? 1 : 0, stick.x, stick.y, stickClick ? 1 : 0));
             }
             frames.WriteLine();
+        }
+
+        static void ReadAimPose(XRController controller, ref Vector3 p, ref Quaternion q)
+        {
+            if (controller == null) return;
+            var position = controller.TryGetChildControl<Vector3Control>("pointerPosition");
+            var rotation = controller.TryGetChildControl<QuaternionControl>("pointerRotation");
+            if (position != null) p = position.ReadValue();
+            if (rotation != null) q = rotation.ReadValue();
         }
 
         void OnMarker(string name, string data) =>

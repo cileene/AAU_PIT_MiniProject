@@ -6,11 +6,12 @@ using Unity.XR.CoreUtils;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Inputs.Simulation;
 
 namespace motioncapture
 {
-    [DefaultExecutionOrder(-100)]
+    [DefaultExecutionOrder(XRInteractionUpdateOrder.k_DeviceSimulator)]
     public class MotionReplay : MonoBehaviour
     {
         public const string SessionKey = "MotionReplay.Session";
@@ -87,6 +88,11 @@ namespace motioncapture
             InputSystem.RemoveDevice(rightController);
         }
 
+        void Start()
+        {
+            if (XRInteractionSimulator.instance) Destroy(XRInteractionSimulator.instance.gameObject);
+        }
+
         void OnSceneStarted(string sceneName)
         {
             for (int i = nextMarker; i < markers.Count; i++)
@@ -143,6 +149,7 @@ namespace motioncapture
             InputState.Change(hmd, head);
             InputState.Change(leftController, Controller("left"));
             InputState.Change(rightController, Controller("right"));
+
         }
 
         XRSimulatedControllerState Controller(string node)
