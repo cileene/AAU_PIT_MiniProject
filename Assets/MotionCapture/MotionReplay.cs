@@ -45,6 +45,7 @@ namespace motioncapture
             var go = new GameObject("[MotionReplay]");
             DontDestroyOnLoad(go);
             go.AddComponent<MotionReplay>().Load(RequestedSession);
+            go.AddComponent<ReplayAvatar>();
         }
 
         void Load(string dir)
@@ -72,6 +73,12 @@ namespace motioncapture
 
         void OnEnable()
         {
+            projectInputSettings = InputSystem.settings;
+            var replaySettings = Instantiate(projectInputSettings);
+            replaySettings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+            replaySettings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+            InputSystem.settings = replaySettings;
+
             hmd = InputSystem.AddDevice<XRSimulatedHMD>();
             leftController = InputSystem.AddDevice<XRSimulatedController>();
             rightController = InputSystem.AddDevice<XRSimulatedController>();
@@ -86,7 +93,10 @@ namespace motioncapture
             InputSystem.RemoveDevice(hmd);
             InputSystem.RemoveDevice(leftController);
             InputSystem.RemoveDevice(rightController);
+            if (projectInputSettings) InputSystem.settings = projectInputSettings;
         }
+
+        InputSettings projectInputSettings;
 
         void Start()
         {
