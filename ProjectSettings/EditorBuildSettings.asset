@@ -5,16 +5,16 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/BedroomScene.unity
     guid: 961267cd33ddd43f0a5abe94eeaa273c
   - enabled: 1
     path: Assets/Scenes/MetroScene.unity
     guid: 0cca4226160b0de4681f3a2a9325756a
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/BakeryScene.unity
     guid: f6b5cf5393587469496562ae920d216d
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/ToiletScene.unity
     guid: f47de96413d9f4f47822e9b5f57fa5fe
   m_configObjects:
