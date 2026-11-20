@@ -3162,6 +3162,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: PLAYER
       objectReference: {fileID: 0}
+    - target: {fileID: 2777445142728398623, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_Action.m_Name
+      value: Scroll
+      objectReference: {fileID: 0}
+    - target: {fileID: 2777445142728398623, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_Action.m_SingletonActionBindings.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2777445142728398623, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_Action.m_SingletonActionBindings.Array.data[0].m_Id
+      value: e9f71a0d-3f7c-4cc0-bf57-20e41b30f237
+      objectReference: {fileID: 0}
+    - target: {fileID: 2777445142728398623, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_Action.m_SingletonActionBindings.Array.data[0].m_Action
+      value: Scroll
+      objectReference: {fileID: 0}
+    - target: {fileID: 4412108541688762783, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4585023225069742796, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_Reference
+      value: 
+      objectReference: {fileID: -8666952849799569744, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+    - target: {fileID: 4585023225069742796, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_UseReference
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4585023225069742796, guid: a05142677c87f45b48405f682c86eeae, type: 3}
+      propertyPath: ScrollAction.m_Action.m_Name
+      value: Scroll
+      objectReference: {fileID: 0}
     - target: {fileID: 6731558972407278394, guid: a05142677c87f45b48405f682c86eeae, type: 3}
       propertyPath: m_LocalPosition.x
       value: -37.155
