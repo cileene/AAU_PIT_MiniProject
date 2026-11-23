@@ -3322,6 +3322,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4048453432821248466, guid: 8fda86c8276dbb440b52b452a65d06dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.2406
+      objectReference: {fileID: 0}
     - target: {fileID: -231856217152437381, guid: 8fda86c8276dbb440b52b452a65d06dd, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
@@ -3448,7 +3452,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3145874408947148068, guid: a05142677c87f45b48405f682c86eeae, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4412108541688762783, guid: a05142677c87f45b48405f682c86eeae, type: 3}
       propertyPath: m_IsActive
