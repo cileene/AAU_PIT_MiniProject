@@ -3098,6 +3098,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 2.9
       objectReference: {fileID: 0}
+    - target: {fileID: -1679583146922776785, guid: 8fda86c8276dbb440b52b452a65d06dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.9
+      objectReference: {fileID: 0}
     - target: {fileID: -231856217152437381, guid: 8fda86c8276dbb440b52b452a65d06dd, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
