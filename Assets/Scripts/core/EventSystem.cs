@@ -48,6 +48,10 @@ namespace core
         /// <summary>The player is at the front of the queue, facing the shopkeeper.</summary>
         public static event Action PlayerReachedCounter;
         public static void RaisePlayerReachedCounter() => PlayerReachedCounter?.Invoke();
+        
+        /// <summary>A message arrived on the player's phone.</summary>
+        public static event Action BedroomMessageArrived;
+        public static void RaiseBedroomMessageArrived() => BedroomMessageArrived?.Invoke();
 
         /// <summary>The shopkeeper says "Hvad kan jeg gøre for dem Hr?".</summary>
         public static event Action PlayerMisgendered;

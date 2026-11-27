@@ -82,9 +82,21 @@ namespace sequencing
             debugRestart?.Dispose();
         }
 
+        bool firstSceneLoaded;
+
+        // With scene reload disabled in Enter Play Mode Options, sceneLoaded never fires for the open scene.
+        void Start()
+        {
+            if (firstSceneLoaded) return;
+            firstSceneLoaded = true;
+            Fader.SetAlpha(1f);
+            StartCoroutine(StartScene());
+        }
+
         void OnSceneLoaded(Scene scene, LoadSceneMode mode)
         {
             if (mode != LoadSceneMode.Single) return;
+            firstSceneLoaded = true;
             Fader.SetAlpha(1f);
             if (!IsTransitioning) StartCoroutine(StartScene());
         }
