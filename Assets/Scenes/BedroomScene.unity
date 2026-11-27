@@ -3804,7 +3804,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::scenes.VoiceLine
   playOn: 6
-  delay: 0
+  delay: 4
   subtitle: {fileID: 0}
   subtitleDuration: 3
 --- !u!82 &7023434562639054883
