@@ -194,3 +194,4 @@ crashlytics-build.properties
 # Unity build backup/debug folders
 *_BackUpThisFolder_ButDontShipItWithYourGame/
 *_BurstDebugInformation_DoNotShip/
+*.symbols.zip
