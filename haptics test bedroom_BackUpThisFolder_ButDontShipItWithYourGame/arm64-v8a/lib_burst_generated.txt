@@ -9,7 +9,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -51,7 +50,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -93,7 +91,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -135,7 +132,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -155,7 +151,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -199,7 +194,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --float-mode=Fast
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -218,7 +212,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -260,7 +253,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
@@ -302,7 +294,6 @@ Library: /Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/BurstOutput/tempbu
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Temp/Burst
---debug=Full
 --emit-version-symbol=True
 --key-folder=/Applications/Unity/Hub/Editor/6000.6.2f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/chh/Documents/GitHub/AAU_PIT_MiniProject/Library/Burst
