@@ -403,7 +403,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca21ec42edad94df4a07832bd3bc63fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BedroomPhoneHaptics
-  clip: {fileID: 0}
+  clip: {fileID: 2460798210113038985, guid: 9fb0260c5e9534322b2e1dba5f0336c0, type: 3}
 --- !u!43 &194862019
 Mesh:
   m_ObjectHideFlags: 0
