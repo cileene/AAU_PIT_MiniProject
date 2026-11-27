@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using Oculus.Haptics;
 
-public class BedroomPhoneBuzzer : MonoBehaviour
+public class PhoneBuzzer : MonoBehaviour
 {
     [SerializeField] private HapticClip clip;
     private HapticClipPlayer player;
@@ -14,7 +14,6 @@ public class BedroomPhoneBuzzer : MonoBehaviour
         player.frequencyShift = 0.2f; // -1..1
         player.isLooping = false; // textures
         player.priority = 20; // 0 = highest
-        PhoneBuzz();
     }
 
     private void OnEnable()
