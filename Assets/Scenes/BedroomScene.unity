@@ -403,7 +403,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca21ec42edad94df4a07832bd3bc63fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BedroomPhoneHaptics
-  clip: {fileID: 0}
+  clip: {fileID: 2460798210113038985, guid: 9fb0260c5e9534322b2e1dba5f0336c0, type: 3}
 --- !u!43 &194862019
 Mesh:
   m_ObjectHideFlags: 0
@@ -2615,6 +2615,51 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::scenes.BedroomDirector
   exitDoorId: BedroomDoor
   messageArivesAfter: 5
+--- !u!1 &1312381847
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1312381849}
+  - component: {fileID: 1312381848}
+  m_Layer: 0
+  m_Name: DoorOpenHaptics
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1312381848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1312381847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e89e25d82604b4209a69085dfa9589d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorOpenHaptics
+  clip: {fileID: 0}
+--- !u!4 &1312381849
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1312381847}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -33.10056, y: 0, z: -1.98619}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1316984468
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3923,3 +3968,4 @@ SceneRoots:
   - {fileID: 1722445008}
   - {fileID: 151302459}
   - {fileID: 1671656892}
+  - {fileID: 1312381849}
