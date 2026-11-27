@@ -14414,7 +14414,7 @@ MonoBehaviour:
   version: 2
   globalVolume: 0
   mode: 0
-  size: {x: 92.11612, y: 14.178164, z: 20.738094}
+  size: {x: 92.11612, y: 14.178164, z: 20.738092}
   overrideRendererFilters: 0
   minRendererVolumeSize: 0.1
   objectLayerMask:
@@ -14452,7 +14452,7 @@ Transform:
   m_GameObject: {fileID: 324243392}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.546402, y: 4.5391626, z: -2.9690247}
+  m_LocalPosition: {x: 0.546402, y: 4.5391626, z: -2.9690256}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -42753,7 +42753,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: c50140ebfa8c84e8d84aab920c2e0075, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.7
+  m_Volume: 1
   m_Pitch: 1
   Loop: 0
   Mute: 0
