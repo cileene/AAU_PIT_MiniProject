@@ -50,6 +50,7 @@ namespace scenes
         void OnCustomersStared() => Fire(Trigger.CustomersStared);
         void OnWomenStartled() => Fire(Trigger.WomenStartled);
         void OnBedroomMessageArrived() => Fire(Trigger.BedroomMessageArrived);
+        
         void Fire(Trigger trigger)
         {
             if (trigger != playOn) return;
