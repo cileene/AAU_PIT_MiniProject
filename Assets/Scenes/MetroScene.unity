@@ -1235,7 +1235,7 @@ AudioSource:
   m_GameObject: {fileID: 705408397}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 7721132474655496399, guid: 928d96293023bf743a181c01563cfc47, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 50a5facc7bee24beb92bd0249f84ecbd, type: 3}
   m_PlayOnAwake: 0
@@ -1684,7 +1684,7 @@ GameObject:
   - component: {fileID: 866673127}
   - component: {fileID: 866673126}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: Ambience
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1699,7 +1699,7 @@ AudioSource:
   m_GameObject: {fileID: 866673125}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 2013283422958109100, guid: 928d96293023bf743a181c01563cfc47, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 97268c33ef22843dc848bb276a587760, type: 3}
   m_PlayOnAwake: 1
@@ -2333,7 +2333,7 @@ AudioSource:
   m_GameObject: {fileID: 138817165}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 7721132474655496399, guid: 928d96293023bf743a181c01563cfc47, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: d3960b3277c004087a1128a873ac34e2, type: 3}
   m_PlayOnAwake: 0
@@ -2517,7 +2517,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::scenes.MetroDirector
   passengersLookAfter: 3
-  sceneDuration: 45
+  sceneDuration: 30
 --- !u!4 &1404455264
 Transform:
   m_ObjectHideFlags: 0
