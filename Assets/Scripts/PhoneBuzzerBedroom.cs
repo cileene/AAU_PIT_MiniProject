@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using Oculus.Haptics;
 
-public class PhoneBuzzer : MonoBehaviour
+public class PhoneBuzzerBedroom : MonoBehaviour
 {
     [SerializeField] private HapticClip clip;
     private HapticClipPlayer player;
@@ -25,7 +25,7 @@ public class PhoneBuzzer : MonoBehaviour
         core.EventSystem.BedroomMessageArrived -= PhoneBuzz;
     }
 
-    public void PhoneBuzz()
+    private void PhoneBuzz()
     {
         player.Play(Controller.Right);
     }
