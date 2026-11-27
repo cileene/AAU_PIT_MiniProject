@@ -370,7 +370,7 @@ GameObject:
   - component: {fileID: 151302459}
   - component: {fileID: 151302460}
   m_Layer: 0
-  m_Name: HapticPlayer
+  m_Name: PhoneHaptics
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2644,7 +2644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e89e25d82604b4209a69085dfa9589d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorOpenHaptics
-  clip: {fileID: 0}
+  clip: {fileID: 2460798210113038985, guid: 15461da3cdde54fa8a1c552aa01d54ce, type: 3}
 --- !u!4 &1312381849
 Transform:
   m_ObjectHideFlags: 0
