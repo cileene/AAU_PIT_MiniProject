@@ -159,9 +159,16 @@ namespace sequencing
             for (int i = 0; i < Mathf.Max(1, spawnSettleFrames); i++) yield return null;
 
             var sceneName = SceneManager.GetActiveScene().name;
-            var spawn = FindAnyObjectByType<PlayerSpawn>();
-            if (spawn) teleporter.Teleport(spawn.transform);
-            else Debug.LogWarning($"[Sequencer] No PlayerSpawn in '{sceneName}'; the player starts wherever they physically stand.");
+            try
+            {
+                var spawn = FindAnyObjectByType<PlayerSpawn>();
+                if (spawn) teleporter.Teleport(spawn.transform);
+                else Debug.LogWarning($"[Sequencer] No PlayerSpawn in '{sceneName}'; the player starts wherever they physically stand.");
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogException(e);
+            }
 
             Fader.FadeIn(fadeInDuration);
             core.EventSystem.RaiseSceneStarted(sceneName);

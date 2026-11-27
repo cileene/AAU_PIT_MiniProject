@@ -102901,10 +102901,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: PLAYER
       objectReference: {fileID: 0}
-    - target: {fileID: 2702220042950726261, guid: a05142677c87f45b48405f682c86eeae, type: 3}
-      propertyPath: m_RenderPostProcessing
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 6731558972407278394, guid: a05142677c87f45b48405f682c86eeae, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.7257
