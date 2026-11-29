@@ -27,7 +27,6 @@ namespace sequencing
         public bool IsTransitioning { get; private set; }
 
         PlayerTeleporter teleporter;
-        Scene startedScene;
         InputAction debugNext, debugRestart;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -83,9 +82,13 @@ namespace sequencing
             debugRestart?.Dispose();
         }
 
+        bool firstSceneLoaded;
+
+        // With scene reload disabled in Enter Play Mode Options, sceneLoaded never fires for the open scene.
         void Start()
         {
-            if (startedScene == SceneManager.GetActiveScene()) return;
+            if (firstSceneLoaded) return;
+            firstSceneLoaded = true;
             Fader.SetAlpha(1f);
             StartCoroutine(StartScene());
         }
@@ -93,6 +96,7 @@ namespace sequencing
         void OnSceneLoaded(Scene scene, LoadSceneMode mode)
         {
             if (mode != LoadSceneMode.Single) return;
+            firstSceneLoaded = true;
             Fader.SetAlpha(1f);
             if (!IsTransitioning) StartCoroutine(StartScene());
         }
@@ -152,13 +156,19 @@ namespace sequencing
 
         IEnumerator StartScene()
         {
-            startedScene = SceneManager.GetActiveScene();
             for (int i = 0; i < Mathf.Max(1, spawnSettleFrames); i++) yield return null;
 
             var sceneName = SceneManager.GetActiveScene().name;
-            var spawn = FindAnyObjectByType<PlayerSpawn>();
-            if (spawn) teleporter.Teleport(spawn.transform);
-            else Debug.LogWarning($"[Sequencer] No PlayerSpawn in '{sceneName}'; the player starts wherever they physically stand.");
+            try
+            {
+                var spawn = FindAnyObjectByType<PlayerSpawn>();
+                if (spawn) teleporter.Teleport(spawn.transform);
+                else Debug.LogWarning($"[Sequencer] No PlayerSpawn in '{sceneName}'; the player starts wherever they physically stand.");
+            }
+            catch (System.Exception e)
+            {
+                Debug.LogException(e);
+            }
 
             Fader.FadeIn(fadeInDuration);
             core.EventSystem.RaiseSceneStarted(sceneName);

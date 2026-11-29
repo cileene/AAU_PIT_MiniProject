@@ -108,7 +108,7 @@ namespace sequencing
         {
             yield return Animate(1f, outDuration);
             atPeak?.Invoke();
-            if (hold > 0f) yield return new WaitForSeconds(hold);
+            if (hold > 0f) yield return new WaitForSecondsRealtime(hold);
             yield return Animate(0f, inDuration);
             fadeRoutine = null;
         }
@@ -121,7 +121,7 @@ namespace sequencing
                 SetAlpha(target);
                 yield break;
             }
-            for (float t = 0f; t < duration; t += Time.deltaTime)
+            for (float t = 0f; t < duration; t += Time.unscaledDeltaTime)
             {
                 SetAlpha(Mathf.Lerp(start, target, t / duration));
                 yield return null;
