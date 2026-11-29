@@ -1,5 +1,6 @@
 using Unity.XR.CoreUtils;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace assistance
 {
@@ -10,12 +11,15 @@ namespace assistance
         public float arrowDistance = 0.6f;
         public float arrowDrop = 0.15f;
         public Color arrowColor = new(1f, 0.85f, 0.2f);
+        [Tooltip("Seconds between audio prompts while at level 3; 0 = play once.")]
+        public float promptRepeatInterval = 2f;
 
         AssistTarget target;
         Transform arrow;
         AudioSource audioSource;
         AudioClip prompt;
         XROrigin origin;
+        float nextPrompt = float.PositiveInfinity;
 
         void Awake()
         {
@@ -24,6 +28,7 @@ namespace assistance
             audioSource = new GameObject("AssistAudio").AddComponent<AudioSource>();
             audioSource.transform.SetParent(transform, false);
             audioSource.spatialBlend = 1f;
+            audioSource.spatialize = true;
             audioSource.playOnAwake = false;
             var clip = Resources.Load<AudioClip>(PromptClipPath);
             prompt = clip ? clip : Tone();
@@ -35,11 +40,23 @@ namespace assistance
             target = level > 0 ? AssistTarget.Current : null;
             if (target) target.SetHighlight(true);
             arrow.gameObject.SetActive(target && level >= 2);
-            if (target && level == 3)
-            {
-                audioSource.transform.position = target.Center;
-                audioSource.PlayOneShot(prompt);
-            }
+            nextPrompt = float.PositiveInfinity;
+            if (target && level == 3) PlayPrompt();
+        }
+
+        void Update()
+        {
+            if (Time.time < nextPrompt) return;
+            if (target) PlayPrompt();
+            else nextPrompt = float.PositiveInfinity;
+        }
+
+        void PlayPrompt()
+        {
+            audioSource.transform.position = target.Center;
+            audioSource.PlayOneShot(prompt);
+            nextPrompt = promptRepeatInterval > 0f ? Time.time + promptRepeatInterval : float.PositiveInfinity;
+            motioncapture.MotionCapture.RaiseMarker("assist_prompt", "");
         }
 
         void LateUpdate()
@@ -62,12 +79,15 @@ namespace assistance
         {
             var root = new GameObject("AssistArrow").transform;
             root.SetParent(transform, false);
-            Part(root, new Vector3(0f, 0f, -0.04f), Quaternion.identity, new Vector3(0.015f, 0.015f, 0.1f));
-            Part(root, new Vector3(0f, 0f, 0.02f), Quaternion.Euler(0f, 45f, 0f), new Vector3(0.05f, 0.015f, 0.05f));
+            var shader = Shader.Find("Universal Render Pipeline/Unlit");
+            var material = shader ? new Material(shader) : new Material(GraphicsSettings.currentRenderPipeline.defaultMaterial);
+            material.color = arrowColor;
+            Part(root, material, new Vector3(0f, 0f, -0.04f), Quaternion.identity, new Vector3(0.015f, 0.015f, 0.1f));
+            Part(root, material, new Vector3(0f, 0f, 0.02f), Quaternion.Euler(0f, 45f, 0f), new Vector3(0.05f, 0.015f, 0.05f));
             return root;
         }
 
-        void Part(Transform parent, Vector3 position, Quaternion rotation, Vector3 scale)
+        static void Part(Transform parent, Material material, Vector3 position, Quaternion rotation, Vector3 scale)
         {
             var part = GameObject.CreatePrimitive(PrimitiveType.Cube);
             Destroy(part.GetComponent<Collider>());
@@ -75,8 +95,8 @@ namespace assistance
             part.transform.SetLocalPositionAndRotation(position, rotation);
             part.transform.localScale = scale;
             var renderer = part.GetComponent<Renderer>();
-            renderer.material.color = arrowColor;
-            renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+            renderer.sharedMaterial = material;
+            renderer.shadowCastingMode = ShadowCastingMode.Off;
         }
 
         static AudioClip Tone()

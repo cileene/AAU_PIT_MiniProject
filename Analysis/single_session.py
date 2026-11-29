@@ -18,6 +18,8 @@ FAILED_WINDOW = 8.0
 NO_PROGRESS_AFTER = 25.0
 HEAD_SEARCH_YAW_SPEED = 70.0
 HEAD_SEARCH_WINDOW = 5.0
+HEAD_SEARCH_AFTER = 15.0
+MAX_YAW_PER_FRAME = 20.0
 MIN_STEP_INTERVAL = 8.0
 MAX_LEVEL = 3
 
@@ -169,7 +171,7 @@ def print_doors(frames, markers):
 
 
 def print_assistance(markers):
-    logged = [m for m in markers if m.name in ("assist_level", "assist_reset")]
+    logged = [m for m in markers if m.name in ("assist_level", "assist_reset", "assist_prompt")]
     if not logged:
         return
     starts = [m.t for m in markers if m.name == "scene_started"]
@@ -177,6 +179,11 @@ def print_assistance(markers):
     for m in logged:
         scene_start = max((t for t in starts if t <= m.t), default=0.0)
         print(f"  {m.t - scene_start:6.1f}s  {m.name:<13} {m.data}")
+
+
+def yaw_delta(previous, frame):
+    delta = angle_between(previous.head_yaw, frame.head_yaw)
+    return 0.0 if delta > MAX_YAW_PER_FRAME else delta
 
 
 def simulate_scene(frames, start, door_t):
@@ -204,11 +211,11 @@ def simulate_scene(frames, start, door_t):
         if t - start >= NO_PROGRESS_AFTER:
             step(t, "R2")
 
-        yaw_window.append((t, angle_between(previous.head_yaw, frame.head_yaw)))
+        yaw_window.append((t, yaw_delta(previous, frame)))
         yaw_total += yaw_window[-1][1]
         while t - yaw_window[0][0] > HEAD_SEARCH_WINDOW:
             yaw_total -= yaw_window.pop(0)[1]
-        if t - start >= HEAD_SEARCH_WINDOW and yaw_total / HEAD_SEARCH_WINDOW > HEAD_SEARCH_YAW_SPEED:
+        if t - start >= max(HEAD_SEARCH_WINDOW, HEAD_SEARCH_AFTER) and yaw_total / HEAD_SEARCH_WINDOW > HEAD_SEARCH_YAW_SPEED:
             step(t, "R3")
     return fired
 
@@ -216,7 +223,7 @@ def simulate_scene(frames, start, door_t):
 def max_window_yaw(frames):
     best, window, total = 0.0, [], 0.0
     for previous, frame in zip(frames, frames[1:]):
-        window.append((frame.t, angle_between(previous.head_yaw, frame.head_yaw)))
+        window.append((frame.t, yaw_delta(previous, frame)))
         total += window[-1][1]
         while frame.t - window[0][0] > HEAD_SEARCH_WINDOW:
             total -= window.pop(0)[1]
@@ -227,7 +234,7 @@ def max_window_yaw(frames):
 
 def print_simulation(frames, markers):
     print(f"\nOffline rules (R1 {FAILED_ATTEMPTS} in {FAILED_WINDOW:.0f}s, R2 {NO_PROGRESS_AFTER:.0f}s, "
-          f"R3 {HEAD_SEARCH_YAW_SPEED:.0f}°/s over {HEAD_SEARCH_WINDOW:.0f}s, step {MIN_STEP_INTERVAL:.0f}s):")
+          f"R3 {HEAD_SEARCH_YAW_SPEED:.0f}°/s over {HEAD_SEARCH_WINDOW:.0f}s after {HEAD_SEARCH_AFTER:.0f}s, step {MIN_STEP_INTERVAL:.0f}s):")
     print("  R1 counts every grip release before the door opened (selects aren't recorded).")
     for name, start, end in scenes(markers):
         if name not in TARGET_SCENES:

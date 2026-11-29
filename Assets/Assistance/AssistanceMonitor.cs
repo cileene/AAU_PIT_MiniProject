@@ -26,6 +26,9 @@ namespace assistance
         public bool useHeadSearch = true;
         public float headSearchYawSpeed = 70f;
         public float headSearchWindow = 5f;
+        public float headSearchAfter = 15f;
+        [Tooltip("Larger per-frame yaw jumps are teleports, not head turns.")]
+        public float maxYawPerFrame = 20f;
 
         [Header("Escalation")]
         public float minStepInterval = 8f;
@@ -154,14 +157,15 @@ namespace assistance
         float HeadYawSpeed()
         {
             if (!origin) return 0f;
-            float yaw = origin.Camera.transform.eulerAngles.y;
+            float yaw = origin.Camera.transform.localEulerAngles.y;
             if (yawSamples.Count == 0) lastYaw = yaw;
             float delta = Mathf.Abs(Mathf.DeltaAngle(lastYaw, yaw));
+            if (delta > maxYawPerFrame) delta = 0f;
             lastYaw = yaw;
             yawSamples.Enqueue((Time.time, delta));
             yawTotal += delta;
             while (Time.time - yawSamples.Peek().t > headSearchWindow) yawTotal -= yawSamples.Dequeue().yaw;
-            return Time.time - sceneStart < headSearchWindow ? 0f : yawTotal / headSearchWindow;
+            return Time.time - sceneStart < Mathf.Max(headSearchWindow, headSearchAfter) ? 0f : yawTotal / headSearchWindow;
         }
 
         void Step(string rule)
