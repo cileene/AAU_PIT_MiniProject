@@ -20,7 +20,6 @@ namespace motioncapture
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
         static void Bootstrap()
         {
-            if (MotionReplay.IsRequested) return;
             var go = new GameObject("[MotionRecorder]");
             DontDestroyOnLoad(go);
             go.AddComponent<MotionRecorder>();
@@ -28,7 +27,7 @@ namespace motioncapture
 
         void Awake()
         {
-            var dir = Path.Combine(Application.persistentDataPath, "MotionCapture", DateTime.UtcNow.ToString("yyyyMMdd_HHmmss", Inv));
+            var dir = Path.Combine(Application.persistentDataPath, "MotionCapture", DateTime.UtcNow.ToString("yyyyMMdd_HHmmss", Inv) + (MotionReplay.IsRequested ? "_replay" : ""));
             Directory.CreateDirectory(dir);
             frames = new StreamWriter(Path.Combine(dir, "frames.csv"));
             markers = new StreamWriter(Path.Combine(dir, "markers.csv"));

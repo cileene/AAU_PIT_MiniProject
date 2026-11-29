@@ -11,6 +11,16 @@ STILL_HEAD_YAW_SPEED = 10.0
 PRE_GRAB_WINDOW = 3.0
 HANDS = ("left", "right")
 
+# Mirror of AssistanceMonitor's defaults, for the offline pass.
+TARGET_SCENES = ("BedroomScene", "ToiletScene")
+FAILED_ATTEMPTS = 3
+FAILED_WINDOW = 8.0
+NO_PROGRESS_AFTER = 25.0
+HEAD_SEARCH_YAW_SPEED = 70.0
+HEAD_SEARCH_WINDOW = 5.0
+MIN_STEP_INTERVAL = 8.0
+MAX_LEVEL = 3
+
 
 @dataclass
 class Frame:
@@ -158,6 +168,80 @@ def print_doors(frames, markers):
               f"{PRE_GRAB_WINDOW:.0f}s before grabbing: yaw {before.yaw_speed:.0f}°/s, hand {before.hand_speed:.2f} m/s, still {before.still_percent:.0f}%")
 
 
+def print_assistance(markers):
+    logged = [m for m in markers if m.name in ("assist_level", "assist_reset")]
+    if not logged:
+        return
+    starts = [m.t for m in markers if m.name == "scene_started"]
+    print("\nAssistance (logged):")
+    for m in logged:
+        scene_start = max((t for t in starts if t <= m.t), default=0.0)
+        print(f"  {m.t - scene_start:6.1f}s  {m.name:<13} {m.data}")
+
+
+def simulate_scene(frames, start, door_t):
+    fired, attempts, held = [], [], {hand: False for hand in HANDS}
+    yaw_window, yaw_total = [], 0.0
+    level, last_step = 0, -math.inf
+
+    def step(t, rule):
+        nonlocal level, last_step
+        if level >= MAX_LEVEL or t - last_step < MIN_STEP_INTERVAL:
+            return
+        level, last_step = level + 1, t
+        fired.append((t - start, level, rule))
+
+    for previous, frame in zip(frames, frames[1:]):
+        t = frame.t
+        for hand in HANDS:
+            if held[hand] and not frame.grip[hand]:
+                attempts = [a for a in attempts + [t] if t - a <= FAILED_WINDOW]
+                if len(attempts) >= FAILED_ATTEMPTS:
+                    attempts = []
+                    step(t, "R1")
+            held[hand] = frame.grip[hand]
+
+        if t - start >= NO_PROGRESS_AFTER:
+            step(t, "R2")
+
+        yaw_window.append((t, angle_between(previous.head_yaw, frame.head_yaw)))
+        yaw_total += yaw_window[-1][1]
+        while t - yaw_window[0][0] > HEAD_SEARCH_WINDOW:
+            yaw_total -= yaw_window.pop(0)[1]
+        if t - start >= HEAD_SEARCH_WINDOW and yaw_total / HEAD_SEARCH_WINDOW > HEAD_SEARCH_YAW_SPEED:
+            step(t, "R3")
+    return fired
+
+
+def max_window_yaw(frames):
+    best, window, total = 0.0, [], 0.0
+    for previous, frame in zip(frames, frames[1:]):
+        window.append((frame.t, angle_between(previous.head_yaw, frame.head_yaw)))
+        total += window[-1][1]
+        while frame.t - window[0][0] > HEAD_SEARCH_WINDOW:
+            total -= window.pop(0)[1]
+        if frame.t - frames[0].t >= HEAD_SEARCH_WINDOW:
+            best = max(best, total / HEAD_SEARCH_WINDOW)
+    return best
+
+
+def print_simulation(frames, markers):
+    print(f"\nOffline rules (R1 {FAILED_ATTEMPTS} in {FAILED_WINDOW:.0f}s, R2 {NO_PROGRESS_AFTER:.0f}s, "
+          f"R3 {HEAD_SEARCH_YAW_SPEED:.0f}°/s over {HEAD_SEARCH_WINDOW:.0f}s, step {MIN_STEP_INTERVAL:.0f}s):")
+    print("  R1 counts every grip release before the door opened (selects aren't recorded).")
+    for name, start, end in scenes(markers):
+        if name not in TARGET_SCENES:
+            continue
+        door_t = next((m.t for m in markers if m.name == "door_opened" and start <= m.t <= end), None)
+        segment = between(frames, start, door_t if door_t is not None else end)
+        if len(segment) < 3:
+            continue
+        fired = simulate_scene(segment, start, door_t)
+        door = f"door at {door_t - start:.1f}s" if door_t is not None else "no door"
+        steps = ", ".join(f"L{level} {rule} at {t:.1f}s" for t, level, rule in fired) or "nothing fires"
+        print(f"  {name.removesuffix('Scene'):<8} {door}, max {HEAD_SEARCH_WINDOW:.0f}s yaw {max_window_yaw(segment):.0f}°/s: {steps}")
+
+
 def main(session):
     session = Path(session)
     frames = load_frames(session / "frames.csv")
@@ -167,6 +251,8 @@ def main(session):
     print_doors(frames, markers)
     presses = grip_presses(frames)
     print(f"\nGrip presses: {len(presses)} at " + ", ".join(f"{t:.1f}s" for t in presses))
+    print_assistance(markers)
+    print_simulation(frames, markers)
 
 
 if __name__ == "__main__":
