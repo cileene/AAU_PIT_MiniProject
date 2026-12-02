@@ -2239,10 +2239,10 @@ ReflectionProbe:
   m_Mode: 0
   m_RefreshMode: 0
   m_TimeSlicingMode: 0
-  m_Resolution: 512
+  m_Resolution: 1024
   m_UpdateFrequency: 0
-  m_BoxSize: {x: 4, y: 2.5, z: 4}
-  m_BoxOffset: {x: 0, y: -0.15, z: 0}
+  m_BoxSize: {x: 4.257861, y: 2.651612, z: 4.1280875}
+  m_BoxOffset: {x: -0.092923164, y: -0.22580588, z: -1.6323779}
   m_NearClip: 0.3
   m_FarClip: 1000
   m_ShadowDistance: 100
@@ -2268,7 +2268,7 @@ Transform:
   m_GameObject: {fileID: 884047983}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.4, z: -0.5}
+  m_LocalPosition: {x: 0.19, y: 1.529, z: 1.132}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
