@@ -12,7 +12,7 @@ namespace assistance
         public float arrowDrop = 0.15f;
         public Color arrowColor = new(1f, 0.85f, 0.2f);
         [Tooltip("Seconds between audio prompts while at level 3; 0 = play once.")]
-        public float promptRepeatInterval = 2f;
+        public float promptRepeatInterval = 8f;
 
         AssistTarget target;
         Transform arrow;
