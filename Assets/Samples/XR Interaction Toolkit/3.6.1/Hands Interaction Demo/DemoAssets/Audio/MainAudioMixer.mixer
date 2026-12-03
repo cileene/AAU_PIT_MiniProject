@@ -28,6 +28,7 @@ AudioMixerController:
     - f0421c9dedfb2c944afe2abf8c0c3992
     - b7f690e7b579dda48a3aba71357148bf
     - fa29025b4c071d544a7d41296f763d1f
+    - 8600659e7896e44b6982bb2078b4bbda
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -44,6 +45,7 @@ AudioMixerGroupController:
   - {fileID: 2575891234949910345}
   - {fileID: 7721132474655496399}
   - {fileID: 2013283422958109100}
+  - {fileID: 7809854192334415861}
   m_Volume: 6a489c81e7efdb945a4b3051d94d1818
   m_Pitch: 78d6b8b277b0d8648bddd582b54ecd94
   m_Send: 00000000000000000000000000000000
@@ -77,9 +79,11 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 19b74fe8ee19709409c64b757abdf86e
   m_FloatValues:
-    6a489c81e7efdb945a4b3051d94d1818: 0.27000841
+    6a489c81e7efdb945a4b3051d94d1818: 3.2656894
+    4a2f75e516a39494c96c74053e54befd: 14.308235
     e8dc2fca905d7124f9021b4b883a1c52: 6.2251854
-    40b2130b618e53f4f81c776ea4f8e0d8: 0.09995127
+    40b2130b618e53f4f81c776ea4f8e0d8: 2.7190697
+    7321e31effcc41f4780acbcec9e95b6b: -2.8722944
   m_TransitionOverrides: {}
 --- !u!244 &478813300159376165
 AudioMixerEffectController:
@@ -91,6 +95,20 @@ AudioMixerEffectController:
   m_EffectID: 7933d196ac254b74f8fd8d0d90a89730
   m_EffectName: Attenuation
   m_MixLevel: d818442ca95a614448776180e8905bf9
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!244 &1091970006686127998
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 6c4c10a5efbce42029f6cc0a743fb5fb
+  m_EffectName: Attenuation
+  m_MixLevel: ebbb3406b9a514a0f9ab8333c7a6ec69
   m_Parameters: []
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
@@ -176,6 +194,25 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: 5926764671693227712}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!243 &7809854192334415861
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BakeryVO
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 8600659e7896e44b6982bb2078b4bbda
+  m_Children: []
+  m_Volume: 4a2f75e516a39494c96c74053e54befd
+  m_Pitch: f4c3fb99bccfa4a16970452072be0f7e
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 1091970006686127998}
   m_UserColorIndex: 0
   m_Mute: 0
   m_Solo: 0
