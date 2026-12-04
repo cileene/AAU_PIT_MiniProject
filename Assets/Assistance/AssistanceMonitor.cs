@@ -1,7 +1,9 @@
 using System.Collections.Generic;
 using Unity.XR.CoreUtils;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
+using UnityEngine.InputSystem.Utilities;
 using XRController = UnityEngine.InputSystem.XR.XRController;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
@@ -125,7 +127,7 @@ namespace assistance
         {
             if (sceneStart < 0f || !AssistTarget.Current || progressed) return;
 
-            if (FailedGrab(0, XRController.leftHand) | FailedGrab(1, XRController.rightHand)) FailedAttempt();
+            if (FailedGrab(0, CommonUsages.LeftHand) | FailedGrab(1, CommonUsages.RightHand)) FailedAttempt();
 
             if (Time.time - sceneStart >= noProgressAfter) Step("R2");
 
@@ -143,15 +145,24 @@ namespace assistance
         }
 
         // A grip press counts as failed on release, if nothing was selected while it was held.
-        bool FailedGrab(int hand, XRController controller)
+        bool FailedGrab(int hand, InternedString usage)
         {
-            var grip = controller?.TryGetChildControl<AxisControl>("grip");
-            bool down = grip != null && grip.ReadValue() > gripPressed;
+            bool down = Grip(usage) > gripPressed;
             if (down && gripDownSince[hand] < 0f) gripDownSince[hand] = Time.time;
             if (down || gripDownSince[hand] < 0f) return false;
             bool failed = lastSelect < gripDownSince[hand];
             gripDownSince[hand] = -1f;
             return failed;
+        }
+
+        // XRController.leftHand can be Meta's proximity device, which has no grip, so check every controller for that hand.
+        static float Grip(InternedString usage)
+        {
+            float value = 0f;
+            foreach (var device in InputSystem.devices)
+                if (device is XRController && device.usages.Contains(usage) && device.TryGetChildControl<AxisControl>("grip") is { } grip)
+                    value = Mathf.Max(value, grip.ReadValue());
+            return value;
         }
 
         float HeadYawSpeed()
