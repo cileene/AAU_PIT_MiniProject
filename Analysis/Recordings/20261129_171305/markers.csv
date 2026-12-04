@@ -1,0 +1,11 @@
+t,name,data
+4.56115,recording_started,"2026-11-29T17:13:05.7471890Z"
+5.26441,scene_started,"BedroomScene"
+30.26820,assist_level,"level=1;rule=R2"
+38.28140,assist_level,"level=2;rule=R2"
+46.29431,assist_level,"level=3;rule=R2"
+62.97415,assist_reset,"reason=door_opened"
+62.97422,door_opened,"BedroomDoor"
+62.97518,scene_ending,"BedroomScene"
+65.49170,scene_started,"MetroScene"
+70.56122,paused,""

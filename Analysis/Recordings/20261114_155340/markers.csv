@@ -1,0 +1,12 @@
+t,name,data
+4.54392,recording_started,"2026-11-14T15:53:40.9827390Z"
+12.05622,door_opened,"BedroomDoor"
+12.05689,scene_ending,"BedroomScene"
+14.29948,scene_started,"MetroScene"
+59.32658,scene_ending,"MetroScene"
+62.25209,scene_started,"BakeryScene"
+108.33029,scene_ending,"BakeryScene"
+111.09608,scene_started,"ToiletScene"
+127.77921,door_opened,"ToiletExit"
+133.09793,scene_ending,"ToiletScene"
+139.12300,paused,""
