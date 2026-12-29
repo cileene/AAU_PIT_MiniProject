@@ -67,6 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "AAU_PIT_MiniProject.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
